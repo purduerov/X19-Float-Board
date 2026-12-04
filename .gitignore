@@ -28,5 +28,14 @@ Thumbs.db
 # Generated local ROV hooks
 .rov-hooks/
 
-# KiCad project backup archives
+# KiCad project backup archives & restore folders
 *-backups/
+_restore_backup_*/
+.history/
+
+# Freerouting temp files
+*.dsn
+*.ses
+
+# KiCad footprint cache
+fp-info-cache
