@@ -943,7 +943,7 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED handsolder")
 		(property "Reference" "D6"
-			(at 0 1.65 180)
+			(at 0 1.75 0)
 			(layer "F.SilkS")
 			(uuid "6dea95d5-6a93-47bb-b322-7347ca5877b6")
 			(effects
@@ -7973,7 +7973,7 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED handsolder")
 		(property "Reference" "D2"
-			(at -0.0025 -1.87 0)
+			(at -0.0025 -2.17 0)
 			(layer "F.SilkS")
 			(uuid "823d5ad8-2e9b-4a6e-9415-252862014867")
 			(effects
@@ -12706,7 +12706,7 @@
 		(descr "THT pad as test Point, diameter 2.0mm, hole diameter 1.0mm")
 		(tags "test point THT pad")
 		(property "Reference" "TP5"
-			(at 2.8 -1.5 0)
+			(at 0 -1.85 0)
 			(layer "F.SilkS")
 			(uuid "eb35523c-2fad-42b1-beeb-dfb593248ea7")
 			(effects
@@ -12821,7 +12821,7 @@
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "D8"
-			(at 0 -1.7 0)
+			(at 0 -2 0)
 			(layer "F.SilkS")
 			(uuid "3b3cb72c-724b-4bbd-8cda-9e2b7434623b")
 			(effects
@@ -13894,7 +13894,7 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED handsolder")
 		(property "Reference" "D3"
-			(at 0 1.65 180)
+			(at 0 1.75 0)
 			(layer "F.SilkS")
 			(uuid "550d5b6b-d195-4f42-8235-eaa83d9053a1")
 			(effects
@@ -14404,7 +14404,7 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED handsolder")
 		(property "Reference" "D4"
-			(at 0 1.65 180)
+			(at 0 1.75 0)
 			(layer "F.SilkS")
 			(uuid "21b6a832-5702-43b2-b902-354d5acfe630")
 			(effects
@@ -16932,7 +16932,7 @@
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "D7"
-			(at 0 -1.6 0)
+			(at 0 -1.9 0)
 			(layer "F.SilkS")
 			(uuid "8f458a7a-0748-49e8-ba25-71052c189afb")
 			(effects
@@ -17401,7 +17401,7 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED handsolder")
 		(property "Reference" "D5"
-			(at 0 1.65 180)
+			(at 0 1.75 0)
 			(layer "F.SilkS")
 			(uuid "34fb6335-cd77-4b38-81d5-c2623c10a5fa")
 			(effects
@@ -18589,7 +18589,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C22"
-			(at 2.17 -0.03 0)
+			(at 0 1.87 90)
 			(layer "F.SilkS")
 			(uuid "ee02d55e-fc98-4db3-9800-a216d9f0fc50")
 			(effects
@@ -21875,7 +21875,7 @@
 		(at 137.4114 119.75)
 		(tags "DR1050-3R3-R ")
 		(property "Reference" "L1"
-			(at -0.0114 -0.05 0)
+			(at -8.4114 0 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "078331b8-af98-4ace-959c-7c7a228a4f44")
@@ -23323,7 +23323,7 @@
 		(descr "Diode SMA (DO-214AC) Handsoldering")
 		(tags "Diode SMA (DO-214AC) Handsoldering")
 		(property "Reference" "D9"
-			(at 5 0 0)
+			(at 5.4 0 0)
 			(layer "F.SilkS")
 			(uuid "cd264300-9e6f-421f-94e4-fb2692822bdc")
 			(effects
@@ -25682,7 +25682,7 @@
 		(at 174.5 114)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
-		(property "Reference" "R13"
+		(property "Reference" "J11"
 			(at 1.25 -4.2 0)
 			(layer "F.SilkS")
 			(uuid "0be5ae91-6ad9-4e1d-bdc5-f8da0f00414e")
@@ -36705,7 +36705,7 @@
 		)
 	)
 	(gr_text "5V"
-		(at 120.4 106.28 0)
+		(at 125 106.35 0)
 		(layer "F.SilkS")
 		(uuid "2b3d1ea9-842c-45ac-a424-09ed035d1c3e")
 		(effects
@@ -36820,7 +36820,7 @@
 		)
 	)
 	(gr_text "3V3"
-		(at 124.8 108.2 0)
+		(at 124.8 108.4 0)
 		(layer "F.SilkS")
 		(uuid "a0bd25b1-140a-46c6-9276-01a4fddc07a7")
 		(effects

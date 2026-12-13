@@ -1298,7 +1298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "048405e7-126e-46cf-bb49-e77962307559")
-		(property "Reference" "R13"
+		(property "Reference" "J11"
 			(at 53.34 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1363,7 +1363,7 @@
 		(instances
 			(project "X19-Float-Board"
 				(path "/00000000-0000-0000-0000-000060e6118b/5f356ab3-657b-42f3-9a8b-ebc79580ebf5"
-					(reference "R13")
+					(reference "J11")
 					(unit 1)
 				)
 			)
