@@ -803,7 +803,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "RFM95W LoRa"
 			(at 88.9 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -909,7 +909,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ed1f11c-fdbf-4e0f-862c-b800571edc3c")
-		(property "Reference" "C_D_RF1"
+		(property "Reference" "C19"
 			(at 67.3036 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -929,7 +929,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 67.31 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -971,7 +971,7 @@
 		(instances
 			(project "X19-Float-Board"
 				(path "/00000000-0000-0000-0000-000060e6118b/c07ea2df-4373-423b-99f3-52af8b77a578"
-					(reference "C_D_RF1")
+					(reference "C19")
 					(unit 1)
 				)
 			)

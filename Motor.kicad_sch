@@ -921,10 +921,54 @@
 		(uuid "603ea733-5a99-4fdc-95ab-ecd614bb3d4c")
 	)
 	(junction
+		(at 125.73 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30a00001-0001-4000-8000-000000000001")
+	)
+	(junction
+		(at 125.73 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30a00001-0001-4000-8000-000000000002")
+	)
+	(junction
+		(at 133.35 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30a00001-0001-4000-8000-000000000003")
+	)
+	(junction
+		(at 133.35 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30a00001-0001-4000-8000-000000000004")
+	)
+	(junction
 		(at 154.94 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d31b5877-8c7b-44bd-93c8-222becf6ce1f")
+	)
+	(wire
+		(pts
+			(xy 125.73 67.31) (xy 125.73 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30a00001-0001-4000-8000-000000000005")
+	)
+	(wire
+		(pts
+			(xy 133.35 67.31) (xy 133.35 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30a00001-0001-4000-8000-000000000006")
 	)
 	(wire
 		(pts
@@ -1134,7 +1178,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b347f0a-3bac-4dc3-8227-22e7b8a36ce3")
-		(property "Reference" "C_D_MOTOR_3"
+		(property "Reference" "C14"
 			(at 121.92 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1145,7 +1189,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47uf"
+		(property "Value" "22uF"
 			(at 121.92 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1156,7 +1200,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 119.0752 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -1198,7 +1242,7 @@
 		(instances
 			(project "X19-Float-Board"
 				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8"
-					(reference "C_D_MOTOR_3")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -1293,7 +1337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "459dd070-1d3c-49e8-a613-5fe1121d76fb")
-		(property "Reference" "C_D_MOTOR_2"
+		(property "Reference" "C13"
 			(at 97.028 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1316,7 +1360,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 112.0648 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -1358,7 +1402,7 @@
 		(instances
 			(project "X19-Float-Board"
 				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8"
-					(reference "C_D_MOTOR_2")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -1376,7 +1420,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ccb4a04-9fbe-471f-b3b1-fc5ab81b43c4")
-		(property "Reference" "MOTOR_CONN2"
+		(property "Reference" "J7"
 			(at 171.45 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1440,7 +1484,7 @@
 		(instances
 			(project "X19-Float-Board"
 				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8"
-					(reference "MOTOR_CONN2")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -1546,6 +1590,50 @@
 					(reference "U9")
 					(unit 1)
 				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 125.73 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "30a00001-0001-4000-8000-000000000010")
+		(property "Reference" "C33" (at 128.27 62.23 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "22uF" (at 128.27 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder" (at 125.73 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 125.73 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "30a00001-0001-4000-8000-000000000011"))
+		(pin "2" (uuid "30a00001-0001-4000-8000-000000000012"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "C33") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 133.35 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "30a00001-0001-4000-8000-000000000020")
+		(property "Reference" "C34" (at 135.89 62.23 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 135.89 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" (at 133.35 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 133.35 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "30a00001-0001-4000-8000-000000000021"))
+		(pin "2" (uuid "30a00001-0001-4000-8000-000000000022"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "C34") (unit 1))
 			)
 		)
 	)
