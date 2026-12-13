@@ -9463,7 +9463,7 @@
 	(footprint "Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "3f1725fe-dcf4-4ab5-b9dd-dc1c8d5a52a5")
-		(at 186 118)
+		(at 183 119)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID3"
@@ -14110,7 +14110,7 @@
 	(footprint "Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "6f2727f9-9b2b-471b-9c6c-a75e84f85196")
-		(at 118 133)
+		(at 121 130.5)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID2"
@@ -17957,7 +17957,7 @@
 	(footprint "Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "c1122ed1-cfb9-4ebd-ae76-347dd949c793")
-		(at 118 75)
+		(at 121 77.5)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID1"
