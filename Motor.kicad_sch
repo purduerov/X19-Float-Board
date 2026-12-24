@@ -5,6 +5,129 @@
 	(uuid "c6e2385c-8b0d-411a-a81e-bb85c99d1ad4")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0.762)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "TP"
+					(at 0 6.858 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "TestPoint"
+					(at 0 5.08 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 5.08 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 5.08 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "test point"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "test point tp"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "Pin* Test*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "TestPoint_0_1"
+					(circle
+						(center 0 3.302)
+						(radius 0.762)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "TestPoint_1_1"
+					(pin passive line
+						(at 0 0 90)
+						(length 2.54)
+						(name "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
 		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
 				(offset 1.016)
@@ -530,7 +653,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Driver_Motor:DRV8871DDA"
+		(symbol "Driver_Motor:DRV8251ADDA"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -546,7 +669,7 @@
 					)
 				)
 			)
-			(property "Value" "DRV8871DDA"
+			(property "Value" "DRV8251ADDA"
 				(at 8.128 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -567,7 +690,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8871.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8251a.pdf"
 				(at 6.35 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -578,7 +701,7 @@
 					)
 				)
 			)
-			(property "Description" "Brushed DC Motor Driver, PWM Control, 45V, 3.6A, Current limiting, HTSOP-8"
+			(property "Description" "Brushed DC Motor Driver, PWM Control, 48V, 4.1A peak, Current mirror IPROPI, HTSOP-8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -611,7 +734,7 @@
 					)
 				)
 			)
-			(symbol "DRV8871DDA_0_1"
+			(symbol "DRV8251ADDA_0_1"
 				(rectangle
 					(start -7.62 7.62)
 					(end 7.62 -7.62)
@@ -624,11 +747,11 @@
 					)
 				)
 			)
-			(symbol "DRV8871DDA_1_1"
-				(pin power_in line
-					(at 0 -10.16 90)
+			(symbol "DRV8251ADDA_1_1"
+				(pin passive line
+					(at 10.16 -5.08 180)
 					(length 2.54)
-					(name "GND"
+					(name "IPROPI"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -679,10 +802,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 10.16 -5.08 180)
+				(pin input line
+					(at -10.16 -5.08 0)
 					(length 2.54)
-					(name "ILIM"
+					(name "VREF"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -733,10 +856,9 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at 0 -10.16 90)
 					(length 2.54)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -1040,6 +1162,40 @@
 		)
 		(uuid "b860c275-6a62-466d-94dc-01a3597226ae")
 	)
+	(wire
+		(pts
+			(xy 139.70 74.93) (xy 144.78 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30a00001-0001-4000-8000-000000000031")
+	)
+	(global_label "3.3 V"
+		(shape input)
+		(at 139.70 74.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "30a00001-0001-4000-8000-000000000032")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.24 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "12 V"
 		(shape input)
 		(at 113.03 59.69 180)
@@ -1108,7 +1264,7 @@
 				)
 			)
 		)
-		(property "Value" "38.3k"
+		(property "Value" "1.24k"
 			(at 168.91 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1491,7 +1647,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Driver_Motor:DRV8871DDA")
+		(lib_id "Driver_Motor:DRV8251ADDA")
 		(at 154.94 69.85 0)
 		(unit 1)
 		(body_style 1)
@@ -1513,7 +1669,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DRV8871DDA"
+		(property "Value" "DRV8251ADDAR"
 			(at 157.0833 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1535,7 +1691,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8871.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8251a.pdf"
 			(at 161.29 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -1546,7 +1702,7 @@
 				)
 			)
 		)
-		(property "Description" "Brushed DC Motor Driver, PWM Control, 45V, 3.6A, Current limiting, HTSOP-8"
+		(property "Description" "Brushed DC Motor Driver, PWM Control, 48V, 4.1A peak, Current mirror IPROPI, HTSOP-8"
 			(at 154.94 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1636,5 +1792,380 @@
 				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "C34") (unit 1))
 			)
 		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 241.30 172.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b54a14e7-a63b-4db4-99ce-5fc555ff3699")
+		(property "Reference" "TP14" (at 241.30 170.72 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TP_PWM1" (at 241.30 174.72 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 241.30 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 241.30 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "a2f165ff-e9b6-4e01-b537-8e2785dfbf28"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "TP14") (unit 1))
+			)
+		)
+	)
+	(label "Motor PWM1"
+		(at 236.22 172.72 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "6880bafd-bccc-46a1-bac8-3f78dda65977")
+	)
+	(wire
+		(pts
+			(xy 236.22 172.72) (xy 241.30 172.72)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e178561b-b7a2-41be-b68e-86600908fe6c")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 241.30 180.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48f6e953-a2e7-4101-9591-22a63538f56d")
+		(property "Reference" "TP15" (at 241.30 178.34 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TP_PWM2" (at 241.30 182.34 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 241.30 180.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 241.30 180.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "a0d757a0-b022-4d91-9f69-e47f2d10931d"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "TP15") (unit 1))
+			)
+		)
+	)
+	(label "Motor PWM2"
+		(at 236.22 180.34 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "19374a72-cca4-42fa-88af-3745d9a41f49")
+	)
+	(wire
+		(pts
+			(xy 236.22 180.34) (xy 241.30 180.34)
+		)
+		(stroke (width 0) (type default))
+		(uuid "b4e7d002-8ff5-43d3-a102-782434931ac7")
+	)
+	(label "IPROPI_RAW"
+		(at 165.10 74.93 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "ae6a74b3-ce8d-4181-803c-0faf9e6e1770")
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 205.74 176.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "941ac05d-2ba0-4b93-aa43-6d4e3cd160dd")
+		(property "Reference" "R40"
+			(at 207.74 175.53 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100k"
+			(at 207.74 177.53 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 205.74 176.53 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "~"
+			(at 205.74 176.53 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Motor PWM1 pull-down"
+			(at 205.74 176.53 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "8a6d903f-5ea5-460b-b4a0-6a68cbcf143e"))
+		(pin "2" (uuid "5c661528-59d4-41f7-b632-9ad76c9ca925"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "Motor PWM1"
+		(at 200.66 172.72 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "32b6820a-165d-438c-8b9f-60119a61592f")
+	)
+	(wire (pts (xy 200.66 172.72) (xy 205.74 172.72)) (stroke (width 0) (type default)) (uuid "88af6c67-fcb0-4469-8f36-e0a07db92439"))
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 180.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3b99bab-a543-443e-97b1-0fca5e2de6c2")
+		(property "Reference" "#PWR0930"
+			(at 205.74 186.69 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 205.74 184.15 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 205.74 180.34 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 205.74 180.34 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "d6ae5e1f-03c6-4e3c-a005-9982d47cbda6"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8"
+					(reference "#PWR0930")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 218.44 176.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f0d630c6-2a04-4437-ad1f-d4899ff1e443")
+		(property "Reference" "R41"
+			(at 220.44 175.53 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100k"
+			(at 220.44 177.53 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 218.44 176.53 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "~"
+			(at 218.44 176.53 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Motor PWM2 pull-down"
+			(at 218.44 176.53 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "76979805-78cc-4ca4-aba3-5982f5d766db"))
+		(pin "2" (uuid "69542944-40ff-4730-9c0c-4f403123de15"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "Motor PWM2"
+		(at 213.36 172.72 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "531e6829-c0b9-459c-9d60-6d56ceedd64f")
+	)
+	(wire (pts (xy 213.36 172.72) (xy 218.44 172.72)) (stroke (width 0) (type default)) (uuid "589df13c-2694-4ea2-8f1b-c476cf6a9cee"))
+	(symbol
+		(lib_id "power:GND")
+		(at 218.44 180.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e851d2d8-9177-4a4e-b277-6addd09b4ee0")
+		(property "Reference" "#PWR0931"
+			(at 218.44 186.69 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 218.44 184.15 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 218.44 180.34 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 218.44 180.34 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "3486280f-c2dc-4acd-82c7-c5f858ac8825"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8"
+					(reference "#PWR0931")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "IPROPI_RAW"
+		(at 200.66 152.40 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "4e629c8d-73d0-40eb-980f-a95cf8ded60a")
+	)
+	(wire (pts (xy 200.66 152.40) (xy 205.74 152.40)) (stroke (width 0) (type default)) (uuid "6c11e402-6111-47ec-a6bb-3b1612c92765"))
+	(wire (pts (xy 205.74 152.40) (xy 210.82 152.40)) (stroke (width 0) (type default)) (uuid "40324071-acac-49e8-8118-6cf864831f57"))
+	(junction (at 205.74 152.40) (diameter 0) (color 0 0 0 0) (uuid "d94682f0-5e8b-427b-91a0-dba43ae42ca2"))
+	(wire (pts (xy 205.74 152.40) (xy 205.74 147.32)) (stroke (width 0) (type default)) (uuid "d95677c4-c342-4cae-88f4-5af097c48c8b"))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 205.74 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4a59a81-827e-4e78-8460-a3241b6780fa")
+		(property "Reference" "TP16" (at 205.74 144.32 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TP_IPROPI" (at 205.74 142.32 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 205.74 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 205.74 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "46ff8b88-2b42-4012-b882-0b2156302b09"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "TP16") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 214.63 152.40 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f47c6a06-4bb6-4b55-a03d-118694b6bb2e")
+		(property "Reference" "R42"
+			(at 214.63 149.86 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10k"
+			(at 214.63 154.94 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 214.63 152.40 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "~"
+			(at 214.63 152.40 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "IPROPI ADC series protection resistor"
+			(at 214.63 152.40 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "d0b87f05-0ed7-4f5f-aa6f-71c431d61127"))
+		(pin "2" (uuid "fd9b8682-c58d-4b77-9e69-168cf78e6ed9"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 218.44 152.40) (xy 223.52 152.40)) (stroke (width 0) (type default)) (uuid "d33c55f9-7e73-473a-ac6b-056048a920ab"))
+	(wire (pts (xy 223.52 152.40) (xy 228.60 152.40)) (stroke (width 0) (type default)) (uuid "06400198-b616-451d-b60e-6aad1ecf50cf"))
+	(junction (at 223.52 152.40) (diameter 0) (color 0 0 0 0) (uuid "3ff49e08-25f5-4af1-a3c6-b6271eebc2d8"))
+	(symbol
+		(lib_id "Device:C")
+		(at 223.52 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e6e418b-8130-43e6-b0ea-c7fd458d3319")
+		(property "Reference" "C35" (at 226.06 154.94 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 226.06 157.48 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" (at 223.52 156.21 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 223.52 156.21 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "279bf411-ad07-495b-9d78-56d070e0cd4b"))
+		(pin "2" (uuid "1c126115-de31-41e0-8dd0-6f96589f931b"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "C35") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 223.52 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "803fcf19-940d-4808-8444-5aa8fd6b1b8a")
+		(property "Reference" "#PWR0932"
+			(at 223.52 166.37 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 223.52 163.83 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 223.52 160.02 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 223.52 160.02 0) (hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "f4213e87-743a-4531-98d0-57aa4d06cfd6"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8"
+					(reference "#PWR0932")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IPROPI"
+		(shape output)
+		(at 228.60 152.40 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "4050688e-5cf0-48bb-a6bd-a609ae5aa7e5")
 	)
 )

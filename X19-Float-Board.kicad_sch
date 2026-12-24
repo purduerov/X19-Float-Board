@@ -1981,6 +1981,16 @@
 				(justify left)
 			)
 		)
+		(pin "IPROPI" output
+			(at 184.15 35.56 180)
+			(uuid "2d59f48f-0ddc-4dd5-9932-d9205250683a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "Motor PWM2" input
 			(at 184.15 39.37 180)
 			(uuid "6232c376-9c8e-46af-9f7d-bf3814278fdd")
@@ -2070,6 +2080,16 @@
 		(pin "Motor PWM 1" output
 			(at 160.02 31.75 0)
 			(uuid "a5b7b478-ca53-4cae-b97c-2a053afd9774")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IPROPI" input
+			(at 160.02 35.56 0)
+			(uuid "d3ef3f2f-dbe6-4582-ba26-b2dcb28f40c2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2356,6 +2376,16 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 160.02 35.56) (xy 184.15 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1ef5052-54ee-4dc5-9913-2b6143166889")
 	)
 	(sheet_instances
 		(path "/"

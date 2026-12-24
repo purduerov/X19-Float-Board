@@ -1,6 +1,5 @@
 (version 1)
-(rule "U11_DMX3_internal_pad_clearance"
-  (priority 10)
-  (constraint clearance (min 0.10mm))
-  (condition "A.memberOfFootprint('U11') && B.memberOfFootprint('U11')")
+(rule "Power_High_to_USB_Isolation"
+  (constraint clearance (min 0.5mm))
+  (condition "A.NetClass == 'Power_High' && B.NetClass == 'FinePitch_USB'")
 )

@@ -2228,4 +2228,37 @@
 	(wire (pts (xy 66.04 30.48) (xy 66.04 33.02)) (stroke (width 0) (type default)) (uuid "31a00001-0001-4000-8000-000000000043"))
 	(wire (pts (xy 66.04 33.02) (xy 76.20 33.02)) (stroke (width 0) (type default)) (uuid "31a00001-0001-4000-8000-000000000044"))
 	(wire (pts (xy 76.20 33.02) (xy 76.20 30.48)) (stroke (width 0) (type default)) (uuid "31a00001-0001-4000-8000-000000000045"))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 241.30 172.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4da6aac6-2c7a-4d88-9e4b-44aeeda0d84d")
+		(property "Reference" "TP12" (at 241.30 170.72 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TP_LIGHT" (at 241.30 174.72 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 241.30 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 241.30 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "fc0d112d-c57a-4f3a-98bf-18172a991b36"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/5f356ab3-657b-42f3-9a8b-ebc79580ebf5" (reference "TP12") (unit 1))
+			)
+		)
+	)
+	(label "Light Voltage"
+		(at 236.22 172.72 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "3f1c1cdf-6604-45a3-92cc-6db2127d93e6")
+	)
+	(wire
+		(pts
+			(xy 236.22 172.72) (xy 241.30 172.72)
+		)
+		(stroke (width 0) (type default))
+		(uuid "4aeca71b-b83d-4661-98ea-964c99617fa0")
+	)
 )

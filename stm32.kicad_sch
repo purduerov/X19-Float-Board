@@ -5,6 +5,310 @@
 	(uuid "e6504fa9-d61a-454c-b25f-0df7d5984224")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0.762)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "TP"
+					(at 0 6.858 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "TestPoint"
+					(at 0 5.08 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 5.08 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 5.08 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "test point"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "test point tp"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "Pin* Test*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "TestPoint_0_1"
+					(circle
+						(center 0 3.302)
+						(radius 0.762)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "TestPoint_1_1"
+					(pin passive line
+						(at 0 0 90)
+						(length 2.54)
+						(name "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 				(pin_numbers
 					(hide yes)
@@ -4440,7 +4744,7 @@
 		(uuid "6d6f81c8-def5-4aad-b3e1-2f4d0df33a33")
 	)
 	(no_connect
-		(at 92.71 78.74)
+		(at 92.71 76.20)
 		(uuid "905bf845-d782-430a-8064-d594c703db8e")
 	)
 	(no_connect
@@ -4452,7 +4756,7 @@
 		(uuid "aebdb491-f220-4c1c-9156-8ae13a19cfc4")
 	)
 	(label "USB_VBUS_SENSE"
-		(at 92.71 76.20 180)
+		(at 163.83 71.12 0)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "20a00001-0001-4000-8000-000000000001")
 	)
@@ -5094,8 +5398,8 @@
 		)
 		(uuid "bf0ab4bc-12a0-4d33-8003-3d5875ffacb0")
 	)
-	(label "EXP_PA10"
-		(at 163.83 71.12 0)
+	(label "EXP_PB1"
+		(at 92.71 73.66 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "20a00001-0001-4000-8000-000000000002")
 	)
@@ -5542,7 +5846,7 @@
 	)
 	(hierarchical_label "RF SCK"
 		(shape input)
-		(at 92.71 63.5 180)
+		(at 163.83 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5553,7 +5857,7 @@
 	)
 	(hierarchical_label "RF RST"
 		(shape input)
-		(at 92.71 73.66 180)
+		(at 92.71 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5608,7 +5912,7 @@
 	)
 	(hierarchical_label "RF INT"
 		(shape input)
-		(at 92.71 60.96 180)
+		(at 163.83 76.20 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5630,7 +5934,7 @@
 	)
 	(hierarchical_label "RF NSS"
 		(shape input)
-		(at 92.71 71.12 180)
+		(at 163.83 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5652,7 +5956,7 @@
 	)
 	(hierarchical_label "RF MOSI"
 		(shape output)
-		(at 92.71 68.58 180)
+		(at 163.83 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5674,7 +5978,7 @@
 	)
 	(hierarchical_label "RF MISO"
 		(shape input)
-		(at 92.71 66.04 180)
+		(at 163.83 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8827,34 +9131,64 @@
 		(stroke (width 0) (type default))
 		(uuid "6606d112-bf99-4343-9497-72f6725d8dff")
 	)
-	(label "EXP_PA9"
-		(at 163.83 73.66 0)
+	(label "EXP_PB0"
+		(at 92.71 71.12 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "10a00001-0001-4000-8000-000000000001")
 	)
-	(no_connect
-		(at 163.83 76.20)
-		(uuid "20a00001-0001-4000-8000-000000000004")
+	(wire
+		(pts
+			(xy 163.83 73.66) (xy 168.91 73.66)
+		)
+		(stroke (width 0) (type default))
+		(uuid "9ab43580-d3f0-4398-85d9-91be14ed9e32")
 	)
-	(label "EXP_PB15"
-		(at 163.83 78.74 0)
+	(label "USART1_TX"
+		(at 166.37 73.66 0)
+		(effects (font (size 1.27 1.27)) (justify bottom))
+		(uuid "bc7a606d-f422-4031-bf37-23426bc63277")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 168.91 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7f4c3b2-3a03-4f89-b01d-26684bd7c6be")
+		(property "Reference" "TP17" (at 171.45 72.39 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TP_TX" (at 171.45 74.93 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 168.91 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 168.91 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e769e6db-380c-4bbc-b602-e2669e040d45"))
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b/b8b01d55-3cf7-40b0-9951-5ecee40f8aa9" (reference "TP17") (unit 1))
+			)
+		)
+	)
+	(label "EXP_PA7"
+		(at 92.71 68.58 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "10a00001-0001-4000-8000-000000000003")
 	)
-	(label "EXP_PB14"
-		(at 163.83 81.28 0)
+	(label "EXP_PA6"
+		(at 92.71 66.04 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "10a00001-0001-4000-8000-000000000004")
 	)
-	(label "EXP_PB13"
-		(at 163.83 83.82 0)
+	(label "EXP_PA5"
+		(at 92.71 63.50 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "10a00001-0001-4000-8000-000000000005")
 	)
-	(label "EXP_PB12"
-		(at 163.83 86.36 0)
+	(hierarchical_label "IPROPI"
+		(shape input)
+		(at 92.71 60.96 180)
 		(effects (font (size 1.27 1.27)) (justify left))
-		(uuid "10a00001-0001-4000-8000-000000000006")
+		(uuid "7971a21d-ad1a-4d28-88b6-0f284760b7d4")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x08")
@@ -8866,7 +9200,7 @@
 		(dnp no)
 		(uuid "10b00001-0001-4000-8000-000000000010")
 		(property "Reference" "J10" (at 264.16 112.30 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "EXP_SPI2_UART" (at 264.16 116.30 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "EXP_SPI1_ADC" (at 264.16 116.30 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" (at 264.16 114.30 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 264.16 114.30 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "10b00001-0001-4000-8000-000000000011"))
@@ -8896,7 +9230,7 @@
 		(stroke (width 0) (type default))
 		(uuid "10b00001-0001-4000-8000-000000000031")
 	)
-	(label "EXP_PA9"
+	(label "EXP_PB1"
 		(at 254.00 109.22 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "10b00001-0001-4000-8000-000000000022")
@@ -8908,7 +9242,7 @@
 		(stroke (width 0) (type default))
 		(uuid "10b00001-0001-4000-8000-000000000032")
 	)
-	(label "EXP_PA10"
+	(label "EXP_PB0"
 		(at 254.00 111.76 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "10b00001-0001-4000-8000-000000000023")
@@ -8920,7 +9254,7 @@
 		(stroke (width 0) (type default))
 		(uuid "10b00001-0001-4000-8000-000000000033")
 	)
-	(label "EXP_PB15"
+	(label "EXP_PA7"
 		(at 254.00 114.30 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "10b00001-0001-4000-8000-000000000024")
@@ -8932,7 +9266,7 @@
 		(stroke (width 0) (type default))
 		(uuid "10b00001-0001-4000-8000-000000000034")
 	)
-	(label "EXP_PB14"
+	(label "EXP_PA6"
 		(at 254.00 116.84 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "10b00001-0001-4000-8000-000000000025")
@@ -8944,7 +9278,7 @@
 		(stroke (width 0) (type default))
 		(uuid "10b00001-0001-4000-8000-000000000035")
 	)
-	(label "EXP_PB13"
+	(label "EXP_PA5"
 		(at 254.00 119.38 180)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "10b00001-0001-4000-8000-000000000026")
@@ -8956,17 +9290,9 @@
 		(stroke (width 0) (type default))
 		(uuid "10b00001-0001-4000-8000-000000000036")
 	)
-	(label "EXP_PB12"
-		(at 254.00 121.92 180)
-		(effects (font (size 1.27 1.27)) (justify left))
-		(uuid "10b00001-0001-4000-8000-000000000027")
-	)
-	(wire
-		(pts
-			(xy 254.00 121.92) (xy 259.08 121.92)
-		)
-		(stroke (width 0) (type default))
-		(uuid "10b00001-0001-4000-8000-000000000037")
+	(no_connect
+		(at 259.08 121.92)
+		(uuid "aa684a06-8a01-4f5f-9f79-98aeb07837d0")
 	)
 	(wire
 		(pts
