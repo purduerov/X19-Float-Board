@@ -1,6 +1,6 @@
 Row,Description,Part,References,Value,Footprint,Quantity Per PCB,Status,Datasheet,Manufacturer,MPN,DigiKey,Temp_Range,Category,Verified,Sim.Pins
 1,"Unpolarized capacitor, small symbol",C_Small,C11,10nf,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,1, ,,,,,,,,
-2,"Unpolarized capacitor, small symbol",C_Small,C8 C10 C15 C18 C19 C20 C21 C24 C26 C34,100nf,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,10, ,,,,,,,,
+2,"Unpolarized capacitor, small symbol",C_Small,C8 C10 C15 C18 C19 C20 C21 C24 C26 C34 C35,100nf,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,11, ,,,,,,,,
 3,"Unpolarized capacitor, small symbol",C_Small,C22 C25,100nF,C_0603_1608Metric,2, ,,,,,,,,
 4,"Unpolarized capacitor, small symbol",C_Small,C1 C2 C31,1uF,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,3, ,,,,,,,,
 5,"Unpolarized capacitor, small symbol",C_Small,C23,2.2uF,C_0603_1608Metric,1, ,,,,,,,,
@@ -23,34 +23,36 @@ Row,Description,Part,References,Value,Footprint,Quantity Per PCB,Status,Datashee
 22,,Conn_01x08,J9 J10,EXP_GPIO,PinHeader_1x08_P2.54mm_Vertical,2, ,~,,,,,,,
 23,"Generic connector, single row, 01x05, script generated",Conn_01x05_Pin,J2,STLINK Connector,PinHeader_1x05_P2.54mm_Vertical,1, ,,,,,,,,
 24,,USB4105-GF-A,J6,USB4105-GF-A,USB4105_GCT,1, ,USB4105-GF-A,,,,,,,
-25,"Inductor, small symbol",L_Small,L1,3.3uH,DR1050,1, ,,,,,,,,
+25,"Inductor, small symbol",L_Small,L1,15uH,L_Bourns_SRP5030T,1, ,https://www.bourns.com/data/global/pdfs/SRP5030T.pdf,,,,,,,
 26,"-3.8A Id, -30V Vds, P-Channel MOSFET, SOT-23",DMP3099L,Q1 Q2,DMP3099L,SOT-23,2, ,https://www.diodes.com/assets/Datasheets/DMP3099L.pdf,,,,,,,
 27,"Resistor, US symbol",R_US,R1,10 mΩ,R_2512_6332Metric_Pad1.40x3.35mm_HandSolder,1, ,,,,,,,,
 28,,R,R36,330,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1, ,~,,,,,,,
 29,"Resistor, small US symbol",R_Small_US,R25,1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
 30,,R,R35,1k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1, ,~,,,,,,,
-31,"Resistor, small US symbol",R_Small_US,R12,1.5k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
-32,,R,R34,2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1, ,~,,,,,,,
-33,"Resistor, small US symbol",R_Small_US,R17 R18,4.7k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2, ,,,,,,,,
-34,"Resistor, small US symbol",R_Small_US,R27 R28,5.1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2, ,,,,,,,,
-35,"Resistor, small US symbol",R_Small_US,R20 R21 R29 R32 R38,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,5, ,,,,,,,,
-36,"Resistor, small US symbol",R_Small_US,R30,10kΩ,R_0603_1608Metric,1, ,,,,,,,,
-37,,R,R33,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1, ,~,,,,,,,
-38,"Resistor, small US symbol",R_Small_US,R24 R31,15k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2, ,,,,,,,,
-39,"Resistor, US symbol",R_US,R3,38.3k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
-40,"Resistor, small US symbol",R_Small_US,R26,49.9k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
-41,"Resistor, small US symbol",R_Small_US,R22,54.9k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
-42,"Resistor, small US symbol",R_Small_US,R23 R37,100k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2, ,,,,,,,,
-43,"Push button switch, generic, two pins",SW_Push,SW1 SW3,SW_Push,SW_SPST_B3U-1000P,2, ,,,,,,,,
-44,"Brushed DC Motor Driver, PWM Control, 45V, 3.6A, Current limiting, HTSOP-8",DRV8871DDA,U9,DRV8871DDA,Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias,1, ,http://www.ti.com/lit/ds/symlink/drv8871.pdf,,,,,,,
-45,"85V, 16-Bit, High-Precision Current/Voltage/Power Monitor with I2C",INA237AIDGSR,U3,INA237AIDGSR,VSSOP_IDGSR_TEX,1, ,https://www.ti.com/lit/ds/symlink/ina237.pdf,Texas Instruments,INA237AIDGSR,296-INA237AIDGSRCT-ND,-40°C to 125°C,Sensors,Yes,
-46,300mA Single LDO Regulator 3.3V Output SOT-23-5,MIC5504-3.3YM5-TR,U12,MIC5504-3.3YM5-TR,SOT-23-5_MC_MCH,1, ,https://ww1.microchip.com/downloads/en/DeviceDoc/MIC550X-300mA-Single-LDO-DS20006584A.pdf,Microchip Technology,MIC5504-3.3YM5-TR,576-4763-1-ND,-40°C to 125°C,Power,Yes,
-47,,rfm95adafruitmodule,U1,RFM95W LoRa,rf module,1, ,,,,,,,,
-48,"ARM Cortex-M33 32-bit MCU+FPU, 144MHz, 256KB Flash, 64KB RAM, LQFP-48",STM32C542CCT6,U2,STM32C542CCT6,LQFP48-7X7,1, ,https://www.st.com/resource/en/datasheet/stm32c542cc.pdf,STMicroelectronics,STM32C542CCT6,https://www.digikey.com/en/products/detail/stmicroelectronics/STM32C542CCT6/28948246,-40°C to 125°C,Logic,,
-49,"2 Channnels Power Mux with Manual and Priority Switchover, 1.6-5.5V Input Voltage, 2.5A Output Current, Ron 40 mOhm, SOT-583-8",TPS2116DRL,U7,TPS2116DRL,SOT-583-8,1, ,https://www.ti.com/lit/ds/symlink/tps2116.pdf,,,,,,,
-50,,TPS561208DDCR,U5,TPS561208DDCR,DDC0006A_N,1, ,https://www.ti.com/lit/gpn/tps561208,,,,,,,
-51,"Very low capacitance ESD protection diode, 2 data-line, SOT-23-6",USBLC6-2SC6,U11,USBLC6-2SC6,SOT-23-6_Handsoldering,1, ,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,,,,,,,
-52,,USBLC6-2SC6,U13,USBLC6-2SC6,SOT-23-6,1, ,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,,,,,,,
+31,"Resistor, US symbol",R_US,R3,1.24k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
+32,"Resistor, small US symbol",R_Small_US,R12,1.5k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
+33,,R,R34,2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1, ,~,,,,,,,
+34,"Resistor, small US symbol",R_Small_US,R17 R18,4.7k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2, ,,,,,,,,
+35,"Resistor, small US symbol",R_Small_US,R27 R28,5.1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2, ,,,,,,,,
+36,"Resistor, small US symbol",R_Small_US,R20 R21 R29 R32 R38,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,5, ,,,,,,,,
+37,"Resistor, small US symbol",R_Small_US,R30,10kΩ,R_0603_1608Metric,1, ,,,,,,,,
+38,,R,R33,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1, ,~,,,,,,,
+39,"Resistor, US symbol",R_US,R42,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,~,,,,,,,
+40,"Resistor, small US symbol",R_Small_US,R24 R31,15k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2, ,,,,,,,,
+41,"Resistor, small US symbol",R_Small_US,R26,49.9k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
+42,"Resistor, small US symbol",R_Small_US,R22,73.2k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
+43,"Resistor, small US symbol VIN2 pull-down for USB-only surface build",R_Small_US,R23 R37 R39,100k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,3, ,,,,,,,,
+44,"Resistor, US symbol",R_US,R40 R41,100k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2, ,~,,,,,,,
+45,"Push button switch, generic, two pins",SW_Push,SW1 SW3,SW_Push,SW_SPST_B3U-1000P,2, ,,,,,,,,
+46,"Brushed DC Motor Driver, PWM Control, 48V, 4.1A peak, Current mirror IPROPI, HTSOP-8",DRV8251ADDA,U9,DRV8251ADDAR,Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias,1, ,https://www.ti.com/lit/ds/symlink/drv8251a.pdf,,,,,,,
+47,"85V, 16-Bit, High-Precision Current/Voltage/Power Monitor with I2C",INA237AIDGSR,U3,INA237AIDGSR,VSSOP_IDGSR_TEX,1, ,https://www.ti.com/lit/ds/symlink/ina237.pdf,Texas Instruments,INA237AIDGSR,296-INA237AIDGSRCT-ND,-40°C to 125°C,Sensors,Yes,
+48,300mA Single LDO Regulator 3.3V Output SOT-23-5,MIC5504-3.3YM5-TR,U12,MIC5504-3.3YM5-TR,SOT-23-5_MC_MCH,1, ,https://ww1.microchip.com/downloads/en/DeviceDoc/MIC550X-300mA-Single-LDO-DS20006584A.pdf,Microchip Technology,MIC5504-3.3YM5-TR,576-4763-1-ND,-40°C to 125°C,Power,Yes,
+49,,rfm95adafruitmodule,U1,RFM95W LoRa,rf module,1, ,,,,,,,,
+50,"ARM Cortex-M33 32-bit MCU+FPU, 144MHz, 256KB Flash, 64KB RAM, LQFP-48",STM32C542CCT6,U2,STM32C542CCT6,LQFP48-7X7,1, ,https://www.st.com/resource/en/datasheet/stm32c542cc.pdf,STMicroelectronics,STM32C542CCT6,https://www.digikey.com/en/products/detail/stmicroelectronics/STM32C542CCT6/28948246,-40°C to 125°C,Logic,,
+51,"2 Channnels Power Mux with Manual and Priority Switchover, 1.6-5.5V Input Voltage, 2.5A Output Current, Ron 40 mOhm, SOT-583-8",TPS2116DRL,U7,TPS2116DRL,SOT-583-8,1, ,https://www.ti.com/lit/ds/symlink/tps2116.pdf,,,,,,,
+52,,TPS561208DDCR,U5,TPS54202DDCR,DDC0006A_N,1, ,https://www.ti.com/lit/gpn/tps54202,,,,,,,
+53,"Very low capacitance ESD protection diode, 2 data-line, SOT-23-6",USBLC6-2SC6,U11,USBLC6-2SC6,SOT-23-6_Handsoldering,1, ,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,,,,,,,
+54,,USBLC6-2SC6,U13,USBLC6-2SC6,SOT-23-6,1, ,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,,,,,,,
 
 
 
@@ -60,11 +62,11 @@ Project info:
 Schematic:,X19-Float-Board
 Variant:,default
 Revision:,
-Date:,2026-12-21_23-46-20
+Date:,2026-12-24_10-58-41
 KiCad Version:,10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1
 Statistics:
-Component Groups:,52
-Component Count:,83
-Fitted Components:,83
+Component Groups:,54
+Component Count:,88
+Fitted Components:,88
 Number of PCBs:,1
-Total Components:,83
+Total Components:,88
