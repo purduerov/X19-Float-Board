@@ -14,7 +14,7 @@ Row,Description,Part,References,Value,Footprint,Quantity Per PCB,Status,Datashee
 13,,LED,D4,LED_5V_YEL,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,1, ,~,,,,,,,
 14,,LED,D6,LED_STAT_BLU,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,1, ,~,,,,,,,
 15,Light emitting diode,LED,D2,PWR Indicator,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,1, ,,,,,,,,1=K 2=A
-16,,D_Zener,D9,SMAJ16A,D_SMA_Handsoldering,1, ,~,,,,,,,
+16,"Unidirectional 16V TVS diode, SMA",D_Zener,D9,SMAJ16A,D_SMA_Handsoldering,1, ,~,,,,,,,
 17,"Generic connector, single row, 01x04, script generated",Conn_01x04_Pin,J8,01x04,Hirose_DF13-04P-1.25DS_1x04_P1.25mm_Horizontal,1, ,,,,,,,,
 18,Molex Micro-Fit 3.0 2-pin right-angle PCB header (12V battery input),Conn_01x02_Socket,J5,436500200,Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal,1, ,https://www.molex.com/en-us/products/part-detail-pdf/436500200?display=pdf,,,,,,,
 19,Molex Micro-Fit 3.0 2-pin right-angle PCB header (pump motor),Conn_01x02_Pin,J7,436500200,Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal,1, ,https://www.molex.com/en-us/products/part-detail-pdf/436500200?display=pdf,,,,,,,
@@ -26,7 +26,7 @@ Row,Description,Part,References,Value,Footprint,Quantity Per PCB,Status,Datashee
 25,"Inductor, small symbol",L_Small,L1,15uH,L_Bourns_SRP5030T,1, ,https://www.bourns.com/data/global/pdfs/SRP5030T.pdf,,,,,,,
 26,"-3.8A Id, -30V Vds, P-Channel MOSFET, SOT-23",DMP3099L,Q1 Q2,DMP3099L,SOT-23,2, ,https://www.diodes.com/assets/Datasheets/DMP3099L.pdf,,,,,,,
 27,"Resistor, US symbol",R_US,R1,10 mΩ,R_2512_6332Metric_Pad1.40x3.35mm_HandSolder,1, ,,,,,,,,
-28,,R,R36,330,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1, ,~,,,,,,,
+28,,R,R36,100,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1, ,~,,,,,,,
 29,"Resistor, small US symbol",R_Small_US,R25,1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
 30,,R,R35,1k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1, ,~,,,,,,,
 31,"Resistor, US symbol",R_US,R3,1.24k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1, ,,,,,,,,
@@ -51,7 +51,7 @@ Row,Description,Part,References,Value,Footprint,Quantity Per PCB,Status,Datashee
 50,"ARM Cortex-M33 32-bit MCU+FPU, 144MHz, 256KB Flash, 64KB RAM, LQFP-48",STM32C542CCT6,U2,STM32C542CCT6,LQFP48-7X7,1, ,https://www.st.com/resource/en/datasheet/stm32c542cc.pdf,STMicroelectronics,STM32C542CCT6,https://www.digikey.com/en/products/detail/stmicroelectronics/STM32C542CCT6/28948246,-40°C to 125°C,Logic,,
 51,"2 Channnels Power Mux with Manual and Priority Switchover, 1.6-5.5V Input Voltage, 2.5A Output Current, Ron 40 mOhm, SOT-583-8",TPS2116DRL,U7,TPS2116DRL,SOT-583-8,1, ,https://www.ti.com/lit/ds/symlink/tps2116.pdf,,,,,,,
 52,,TPS561208DDCR,U5,TPS54202DDCR,DDC0006A_N,1, ,https://www.ti.com/lit/gpn/tps54202,,,,,,,
-53,"Very low capacitance ESD protection diode, 2 data-line, SOT-23-6",USBLC6-2SC6,U11,USBLC6-2SC6,SOT-23-6_Handsoldering,1, ,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,,,,,,,
+53,"Very low capacitance ESD protection diode, 2 data-line, SOT-23-6",USBLC6-2SC6,U11 U14,USBLC6-2SC6,SOT-23-6_Handsoldering,2, ,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,,,,,,,
 54,,USBLC6-2SC6,U13,USBLC6-2SC6,SOT-23-6,1, ,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,,,,,,,
 
 
@@ -62,11 +62,11 @@ Project info:
 Schematic:,X19-Float-Board
 Variant:,default
 Revision:,
-Date:,2026-12-24_10-58-41
+Date:,2026-12-25_09-20-32
 KiCad Version:,10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1
 Statistics:
 Component Groups:,54
-Component Count:,88
-Fitted Components:,88
+Component Count:,89
+Fitted Components:,89
 Number of PCBs:,1
-Total Components:,88
+Total Components:,89
