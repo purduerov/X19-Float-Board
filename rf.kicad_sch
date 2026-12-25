@@ -691,7 +691,7 @@
 		)
 		(uuid "e467e718-e9b5-4108-91d7-80c73033ef1b")
 	)
-	(global_label "3.3 V"
+	(global_label "5 V"
 		(shape input)
 		(at 58.42 58.42 180)
 		(fields_autoplaced yes)

@@ -7407,6 +7407,7 @@
 		(property "Value" "SMAJ16A" (at 81.28 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering" (at 78.74 152.40 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Datasheet" "~" (at 78.74 152.40 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Unidirectional 16V TVS diode, SMA" (at 78.74 152.40 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "32a00001-0001-4000-8000-000000000081"))
 		(pin "2" (uuid "32a00001-0001-4000-8000-000000000082"))
 		(instances

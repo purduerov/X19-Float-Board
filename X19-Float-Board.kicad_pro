@@ -638,7 +638,7 @@
       },
       {
         "netclass": "FinePitch_USB",
-        "pattern": "*J6-CC*"
+        "pattern": "*CC*"
       }
     ]
   },
