@@ -1,0 +1,248 @@
+{
+  "tool": "KiCad 10.0.1",
+  "review_only": true,
+  "base": "2f0910f",
+  "trial": "2026-12-30D",
+  "source_hash_scope": "Local saved KiCad source bytes before Git line ending normalization",
+  "base_pcb_sha256": "0308e5569af49c53c62305d5b9ada550edfd7f29f2f71a25b0e00f0fb4f0eeb4",
+  "trial_pcb_sha256": "ce66262e482fc0d02c28f0c5c6551a8a6c4a771e823d3e4fffe2275e31b08ac2",
+  "main_only_parts": [
+    {
+      "reference": "C36",
+      "old": "C0603C104K5RACTU",
+      "new": "CC0603KRX5R8BB105",
+      "value": "1uF"
+    },
+    {
+      "reference": "D10",
+      "old": null,
+      "new": "BZT52C15-7-F",
+      "value": "BZT52C15"
+    },
+    {
+      "reference": "Q1",
+      "old": "DMP3099LQ-7",
+      "new": "SI2347DS-T1-GE3",
+      "value": "Si2347DS"
+    },
+    {
+      "reference": "Q2",
+      "old": "DMP3099LQ-7",
+      "new": "SI2347DS-T1-GE3",
+      "value": "Si2347DS"
+    },
+    {
+      "reference": "R23",
+      "old": "RMCF0603FT100K",
+      "new": "RC0603FR-075K1P",
+      "value": "5.1k"
+    },
+    {
+      "reference": "R37",
+      "old": "RMCF0603FT100K",
+      "new": "RC0603FR-132K2P",
+      "value": "2.2k"
+    },
+    {
+      "reference": "R38",
+      "old": "RT0603DRD0710KL",
+      "new": "RMCF0603FT100K",
+      "value": "100k"
+    }
+  ],
+  "position_file_changes": [
+    {
+      "reference": "D10",
+      "old": null,
+      "new": {
+        "Designator": "D10",
+        "Mid X": "184.3000mm",
+        "Mid Y": "-83.6000mm",
+        "Layer": "Top",
+        "Rotation": "270.0"
+      }
+    },
+    {
+      "reference": "R23",
+      "old": {
+        "Designator": "R23",
+        "Mid X": "179.1800mm",
+        "Mid Y": "-83.6875mm",
+        "Layer": "Top",
+        "Rotation": "270.0"
+      },
+      "new": {
+        "Designator": "R23",
+        "Mid X": "179.1800mm",
+        "Mid Y": "-81.8625mm",
+        "Layer": "Top",
+        "Rotation": "270.0"
+      }
+    }
+  ],
+  "all_vias_unchanged": 187,
+  "changed_track_nets": [
+    "Q1_G",
+    "J4 pin 1 renamed SW_CMD_N"
+  ],
+  "fills_with_changed_area": [
+    "F.Cu VBAT_PROT",
+    "F.Cu GND"
+  ],
+  "feedback_ground_tie": "U5.1",
+  "comparison": "UTF-8 date fields in generated headers normalized. On the two inner and rear copper layers only, map the single J4 pin 1 net attribute to SW_CMD_N before hashing. No plotted coordinate or tool substitutions.",
+  "plots": [
+    {
+      "name": "X19-Float-Board-B_Cu.gbl",
+      "times_normalized": 2,
+      "renamed_j4": true,
+      "identical": true,
+      "shaC": "0d27fef5f30bfd7eaca2af20560ea981a1ee4409742e4e2b519425a3ee72c7c3",
+      "shaD": "0d27fef5f30bfd7eaca2af20560ea981a1ee4409742e4e2b519425a3ee72c7c3"
+    },
+    {
+      "name": "X19-Float-Board-B_Mask.gbs",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": true,
+      "shaC": "e9592dde45e1f94ab15f13386168567232dcfd8762c4c51a9a272dbdb5f6a63e",
+      "shaD": "e9592dde45e1f94ab15f13386168567232dcfd8762c4c51a9a272dbdb5f6a63e"
+    },
+    {
+      "name": "X19-Float-Board-B_Silkscreen.gbo",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": false,
+      "shaC": "57e260cf4685b0eff2696736da7be9bbc5ef1037b11de83205a13f4a2c450625",
+      "shaD": "4a81ce856d36f373efcaf7bb09543cba907d2b137c11408cc3d69e7cc7c91ffa"
+    },
+    {
+      "name": "X19-Float-Board-Edge_Cuts.gm1",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": true,
+      "shaC": "3c102668a0855278457b29bce62ca31530936c47345e3e957822b2377491b4e6",
+      "shaD": "3c102668a0855278457b29bce62ca31530936c47345e3e957822b2377491b4e6"
+    },
+    {
+      "name": "X19-Float-Board-F_Cu.gtl",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": false,
+      "shaC": "2fda343c8b86808413f7d2ff1f622a7cf1e06870c770d6350f3c7da8d3cf214d",
+      "shaD": "217f4622c7a61555155db9d47e3c7d693f4251a0fe88954d94c9d1895b8b86e7"
+    },
+    {
+      "name": "X19-Float-Board-F_Mask.gts",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": false,
+      "shaC": "13a073fb0d8d3e60800295b52b3af0764527db754c808e5fea827edbadd2ddca",
+      "shaD": "0537642483da9042051e3dcfffe730312d55c37bd63476cf814bbfa10278f531"
+    },
+    {
+      "name": "X19-Float-Board-F_Paste.gtp",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": false,
+      "shaC": "42a2e388fe6fa1144fc520e4028ef7077f58bfaea121da33756c88c25925f17a",
+      "shaD": "3b62278269d8397932167bc0952848e3d85bc2cb506598842e4641c4f0da4d29"
+    },
+    {
+      "name": "X19-Float-Board-F_Silkscreen.gto",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": false,
+      "shaC": "f12cffe1b3d14dce651bb11242a7aee23311676e6921c755f8e9a475194b7c9a",
+      "shaD": "03104ae1a585626bf919e7a8f095f1a6c84caf669554d2675a99ec630fe65231"
+    },
+    {
+      "name": "X19-Float-Board-In1_Cu.g1",
+      "times_normalized": 2,
+      "renamed_j4": true,
+      "identical": true,
+      "shaC": "ec1ce3f87b8f5bd0e1741d4f4db81d12e4cf1a5498ca2808979ea6343fc2e062",
+      "shaD": "ec1ce3f87b8f5bd0e1741d4f4db81d12e4cf1a5498ca2808979ea6343fc2e062"
+    },
+    {
+      "name": "X19-Float-Board-In2_Cu.g2",
+      "times_normalized": 2,
+      "renamed_j4": true,
+      "identical": true,
+      "shaC": "4e9cb9f3bc46ac081658bf4cf30e54079c95a7cd7b2e8b9596d0e1bded05d1d3",
+      "shaD": "4e9cb9f3bc46ac081658bf4cf30e54079c95a7cd7b2e8b9596d0e1bded05d1d3"
+    },
+    {
+      "name": "X19-Float-Board-job.gbrjob",
+      "times_normalized": 1,
+      "renamed_j4": false,
+      "identical": true,
+      "shaC": "93f54af5f71575d9a05c7e037cededf2416199d5e9e422c25c839fc6d40f55b0",
+      "shaD": "93f54af5f71575d9a05c7e037cededf2416199d5e9e422c25c839fc6d40f55b0"
+    },
+    {
+      "name": "X19-Float-Board-NPTH-drl_map.gbr",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": true,
+      "shaC": "6b0b82a2461eb6a9a224dee4bcfcc0e5bda1aed628a32126d23e1a0e98c87247",
+      "shaD": "6b0b82a2461eb6a9a224dee4bcfcc0e5bda1aed628a32126d23e1a0e98c87247"
+    },
+    {
+      "name": "X19-Float-Board-NPTH.drl",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": true,
+      "shaC": "9b8a95841f82aeae21bea29703b030e869272bc268b3dc15b519a22f62101f3f",
+      "shaD": "9b8a95841f82aeae21bea29703b030e869272bc268b3dc15b519a22f62101f3f"
+    },
+    {
+      "name": "X19-Float-Board-PTH-drl_map.gbr",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": true,
+      "shaC": "955f59d2e68bf34201f2ce10d1c3c0f6a8e9cea79f1647c9daf8c26ecb3991f0",
+      "shaD": "955f59d2e68bf34201f2ce10d1c3c0f6a8e9cea79f1647c9daf8c26ecb3991f0"
+    },
+    {
+      "name": "X19-Float-Board-PTH.drl",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": true,
+      "shaC": "db8080b00e65f7f267581d99b267224473f4e11702c1584d1edca9db900b13df",
+      "shaD": "db8080b00e65f7f267581d99b267224473f4e11702c1584d1edca9db900b13df"
+    },
+    {
+      "name": "X19-Float-Board-Float-F_Paste.csv",
+      "times_normalized": 0,
+      "renamed_j4": false,
+      "identical": false,
+      "shaC": "ee7cb05359c3df5262a22c4a851d842d2dbf0dd46a35e26cac29cfcfa4cedb47",
+      "shaD": "1f5579d52beb5bd87f7b3fb9257b6cc022c694d667f5a91f1079f3427cdfaa01"
+    },
+    {
+      "name": "X19-Float-Board-Float-F_Paste.gtp",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": false,
+      "shaC": "740d92f1d3bbd311bf22cfa751d8548e6e22ed050b753bedbe107738d35e0303",
+      "shaD": "16d56708550ccfe38642459925c863b7bffd82463b076cd4ec2bf0df89270f47"
+    },
+    {
+      "name": "X19-Float-Board-Surface-F_Paste.csv",
+      "times_normalized": 0,
+      "renamed_j4": false,
+      "identical": true,
+      "shaC": "624a7fe2b5c3f1d15217b2e8a79d9292ee1afae8d4b6679f42a24e564bcb8fb8",
+      "shaD": "624a7fe2b5c3f1d15217b2e8a79d9292ee1afae8d4b6679f42a24e564bcb8fb8"
+    },
+    {
+      "name": "X19-Float-Board-Surface-F_Paste.gtp",
+      "times_normalized": 2,
+      "renamed_j4": false,
+      "identical": true,
+      "shaC": "27be44b3210031308e92d8c07f3aa2376e519ae3f2b67850d9f5ed569723c6f0",
+      "shaD": "27be44b3210031308e92d8c07f3aa2376e519ae3f2b67850d9f5ed569723c6f0"
+    }
+  ]
+}

@@ -36,6 +36,16 @@ _restore_backup_*/
 # Freerouting temp files
 *.dsn
 *.ses
+/temp-freerouting.rules
+/X19-Float-Board.rules
+
+# Local validation and board review outputs
+/drc_report.txt
+/erc_report.txt
+/docs/assembly-fit/data/
+/docs/assembly-fit/profile.json
+__pycache__/
+*.py[cod]
 
 # KiCad footprint cache
 fp-info-cache

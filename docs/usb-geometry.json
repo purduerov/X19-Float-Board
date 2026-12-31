@@ -1,0 +1,86 @@
+{
+  "tool": "pcb.py edit inspect-nets float --json-out (full uncropped geometry in mm)",
+  "base": "trial/slew-20261230 at 914bc8a",
+  "trial": "trial/usb-20261230, 2026-12-30E",
+  "saved_pcb_sha256": {
+    "D": "ce66262e482fc0d02c28f0c5c6551a8a6c4a771e823d3e4fffe2275e31b08ac2",
+    "E": "460ffdc64fe1d6df9b083c06f67f0d4a87de2224727d68dbaf6cf06d6ff9eef0"
+  },
+  "scope": "Exact multiset comparison of footprints, pads, tracks, vias and fill summaries, including UUIDs and lock status. Zone polygons, silk, mask, stencil and drill artwork need their own review. Pad counts include nonplated holes.",
+  "unchanged": {
+    "existing_footprint_positions": 129,
+    "existing_pad_geometries": 377,
+    "existing_via_positions_and_drills": 187,
+    "unchanged_track_records": 576,
+    "unchanged_via_records": 184,
+    "unchanged_fill_bounds": 17
+  },
+  "change": {
+    "footprints": {
+      "before": 129,
+      "after": 130,
+      "new_part": "R52",
+      "value_change": "C31 from 1uF to 2.2uF"
+    },
+    "new_pads": [
+      "R52.1",
+      "R52.2"
+    ],
+    "renamed_pads": [
+      "J6.A4-B9",
+      "J6.B4-A9",
+      "U11.5",
+      "U14.5"
+    ],
+    "tracks": {
+      "before": 590,
+      "after": 592,
+      "records_replaced": 14,
+      "records_created": 16,
+      "affected_nets": [
+        "/PWR/USB C 5V",
+        "/stm32/USB_RAW"
+      ]
+    },
+    "new_via": {
+      "uid": "0fa57237-9342-4fe3-9dfc-df4e2731e962",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "locked": true,
+      "x": 140.2,
+      "y": 81.06,
+      "size": 0.6,
+      "drill": 0.3,
+      "net": "/PWR/USB C 5V"
+    },
+    "fill_area_changes_mm2": [
+      {
+        "layer": "F.Cu",
+        "net": "GND",
+        "change": -0.78853
+      },
+      {
+        "layer": "F.Cu",
+        "net": "/PWR/12 V High",
+        "change": -0.003031
+      },
+      {
+        "layer": "B.Cu",
+        "net": "GND",
+        "change": -8.644065
+      },
+      {
+        "layer": "In1.Cu",
+        "net": "GND",
+        "change": -0.791497
+      },
+      {
+        "layer": "In2.Cu",
+        "net": "GND",
+        "change": -0.791497
+      }
+    ]
+  }
+}

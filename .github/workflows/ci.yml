@@ -21,5 +21,5 @@ jobs:
   run-validation:
     uses: purduerov/pcb-devops/.github/workflows/run-kicad-ci.yml@master
     with:
-      strict_drc: false
+      strict_drc: true
     secrets: inherit

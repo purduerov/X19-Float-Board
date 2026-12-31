@@ -653,7 +653,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Driver_Motor:DRV8251ADDA"
+		(symbol "FloatControl:DRV8251ADDA"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -748,13 +748,13 @@
 				)
 			)
 			(symbol "DRV8251ADDA_1_1"
-				(pin passive line
+				(pin output line
 					(at 10.16 -5.08 180)
 					(length 2.54)
 					(name "IPROPI"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.0 1.0)
 							)
 						)
 					)
@@ -892,7 +892,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at 0 -10.16 90)
 					(length 2.54)
 					(hide yes)
@@ -1031,50 +1031,50 @@
 		)
 	)
 	(junction
-		(at 118.11 67.31)
+		(at 55.88 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0661345e-a2b5-4327-bda6-62f23387fda0")
 	)
 	(junction
-		(at 118.11 59.69)
+		(at 55.88 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "603ea733-5a99-4fdc-95ab-ecd614bb3d4c")
 	)
 	(junction
-		(at 125.73 59.69)
+		(at 73.66 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30a00001-0001-4000-8000-000000000001")
 	)
 	(junction
-		(at 125.73 80.01)
+		(at 73.66 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30a00001-0001-4000-8000-000000000002")
 	)
 	(junction
-		(at 133.35 59.69)
+		(at 91.44 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30a00001-0001-4000-8000-000000000003")
 	)
 	(junction
-		(at 133.35 80.01)
+		(at 91.44 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30a00001-0001-4000-8000-000000000004")
 	)
 	(junction
-		(at 154.94 80.01)
+		(at 139.7 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d31b5877-8c7b-44bd-93c8-222becf6ce1f")
 	)
 	(wire
 		(pts
-			(xy 125.73 67.31) (xy 125.73 80.01)
+			(xy 73.66 67.31) (xy 73.66 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1084,7 +1084,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 67.31) (xy 133.35 80.01)
+			(xy 91.44 67.31) (xy 91.44 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1094,7 +1094,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 67.31) (xy 118.11 67.31)
+			(xy 38.1 67.31) (xy 55.88 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1104,7 +1104,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 80.01) (xy 154.94 80.01)
+			(xy 181.61 80.01) (xy 139.7 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1114,7 +1114,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 59.69) (xy 118.11 59.69)
+			(xy 38.1 59.69) (xy 55.88 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1124,7 +1124,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 59.69) (xy 154.94 59.69)
+			(xy 55.88 59.69) (xy 139.7 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1134,7 +1134,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 80.01) (xy 154.94 80.01)
+			(xy 55.88 80.01) (xy 139.7 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1144,7 +1144,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 74.93) (xy 172.72 80.01)
+			(xy 181.61 74.93) (xy 181.61 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1154,7 +1154,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 67.31) (xy 118.11 80.01)
+			(xy 55.88 67.31) (xy 55.88 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1164,7 +1164,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.70 74.93) (xy 144.78 74.93)
+			(xy 124.46 74.93) (xy 129.54 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1172,9 +1172,29 @@
 		)
 		(uuid "30a00001-0001-4000-8000-000000000031")
 	)
+	(label "MOTOR_OUT2"
+		(at 149.86 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30a00001-0001-4000-8000-000000000041")
+	)
+	(label "MOTOR_OUT1"
+		(at 149.86 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30a00001-0001-4000-8000-000000000042")
+	)
 	(global_label "3.3 V"
 		(shape input)
-		(at 139.70 74.93 180)
+		(at 124.46 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1184,7 +1204,7 @@
 		)
 		(uuid "30a00001-0001-4000-8000-000000000032")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.24 74.93 0)
+			(at 117.0 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1198,7 +1218,7 @@
 	)
 	(global_label "12 V"
 		(shape input)
-		(at 113.03 59.69 180)
+		(at 38.1 59.69 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1208,7 +1228,7 @@
 		)
 		(uuid "f0161858-34cb-4052-8600-2dc45cf396a8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.5696 59.69 0)
+			(at 30.6396 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1222,7 +1242,7 @@
 	)
 	(hierarchical_label "Motor PWM2"
 		(shape input)
-		(at 144.78 67.31 180)
+		(at 129.54 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1233,7 +1253,7 @@
 	)
 	(hierarchical_label "Motor PWM1"
 		(shape input)
-		(at 144.78 64.77 180)
+		(at 129.54 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1244,7 +1264,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 168.91 74.93 270)
+		(at 177.8 74.93 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1255,7 +1275,7 @@
 		(fields_autoplaced yes)
 		(uuid "1af6c8e1-6148-499d-8d86-d5ea451a4345")
 		(property "Reference" "R3"
-			(at 168.91 68.58 90)
+			(at 177.8 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1265,7 +1285,7 @@
 			)
 		)
 		(property "Value" "1.24k"
-			(at 168.91 71.12 90)
+			(at 177.8 78.105 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1275,7 +1295,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 168.656 75.946 90)
+			(at 177.546 75.946 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1286,7 +1306,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 74.93 0)
+			(at 177.8 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1296,8 +1316,12 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-071K24L"
+			(at 177.8 74.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "Resistor, US symbol"
-			(at 168.91 74.93 0)
+			(at 177.8 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1324,7 +1348,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 118.11 63.5 0)
+		(at 55.88 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1335,29 +1359,27 @@
 		(fields_autoplaced yes)
 		(uuid "1b347f0a-3bac-4dc3-8227-22e7b8a36ce3")
 		(property "Reference" "C14"
-			(at 121.92 62.2299 0)
+			(at 63.5 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "22uF"
-			(at 121.92 64.7699 0)
+			(at 63.5 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 119.0752 67.31 0)
+			(at 56.8452 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1368,7 +1390,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 63.5 0)
+			(at 55.88 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1378,8 +1400,12 @@
 				)
 			)
 		)
+		(property "MPN" "MSASG32MSB5226MPNA01"
+			(at 55.88 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "Unpolarized capacitor"
-			(at 118.11 63.5 0)
+			(at 55.88 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1406,7 +1432,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 154.94 80.01 0)
+		(at 139.7 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1417,7 +1443,7 @@
 		(fields_autoplaced yes)
 		(uuid "42a21857-22d3-441c-b566-d78713d819d8")
 		(property "Reference" "#PWR07"
-			(at 154.94 86.36 0)
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1428,7 +1454,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 85.09 0)
+			(at 139.7 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1438,7 +1464,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 80.01 0)
+			(at 139.7 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1449,7 +1475,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 80.01 0)
+			(at 139.7 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1460,7 +1486,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 80.01 0)
+			(at 139.7 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1484,7 +1510,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 113.03 63.5 180)
+		(at 38.1 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1494,30 +1520,28 @@
 		(dnp no)
 		(uuid "459dd070-1d3c-49e8-a613-5fe1121d76fb")
 		(property "Reference" "C13"
-			(at 97.028 62.23 0)
-			(hide yes)
+			(at 45.72 62.23 0)
+			
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "10uf"
-			(at 105.156 64.262 0)
+		(property "Value" "4.7µF"
+			(at 45.72 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 112.0648 59.69 0)
+			(at 37.1348 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1528,7 +1552,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 63.5 0)
+			(at 38.1 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1538,8 +1562,12 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1V475K125AC"
+			(at 38.1 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "Unpolarized capacitor"
-			(at 113.03 63.5 0)
+			(at 38.1 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1566,7 +1594,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 170.18 67.31 180)
+		(at 179.07 67.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1577,29 +1605,27 @@
 		(fields_autoplaced yes)
 		(uuid "4ccb4a04-9fbe-471f-b3b1-fc5ab81b43c4")
 		(property "Reference" "J7"
-			(at 171.45 64.7699 0)
+			(at 187.96 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "436500200"
-			(at 171.45 67.3099 0)
+			(at 187.96 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal"
-			(at 170.18 67.31 0)
+		(property "Footprint" "CustomFootprints:Molex_43650-0200_Horizontal_FloatEdge"
+			(at 179.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1610,7 +1636,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/436500200?display=pdf"
-			(at 170.18 67.31 0)
+			(at 179.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1620,8 +1646,12 @@
 				)
 			)
 		)
+		(property "MPN" "0436500200"
+			(at 179.07 67.31 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "Molex Micro-Fit 3.0 2-pin right-angle PCB header (pump motor)"
-			(at 170.18 67.31 0)
+			(at 179.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1647,8 +1677,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Driver_Motor:DRV8251ADDA")
-		(at 154.94 69.85 0)
+		(lib_id "FloatControl:DRV8251ADDA")
+		(at 139.7 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1659,29 +1689,27 @@
 		(fields_autoplaced yes)
 		(uuid "5e1cfb63-41ad-460a-861d-b6cce1843665")
 		(property "Reference" "U9"
-			(at 157.0833 57.15 0)
+			(at 139.7 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "DRV8251ADDAR"
-			(at 157.0833 59.69 0)
+			(at 139.7 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias"
-			(at 161.29 71.12 0)
+		(property "Footprint" "CustomFootprints:Texas_DDA0008B_DRV8251A_Mask2.71x3.40mm_6x0.30mm_OutsidePaste"
+			(at 146.05 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1692,7 +1720,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8251a.pdf"
-			(at 161.29 71.12 0)
+			(at 146.05 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1702,8 +1730,12 @@
 				)
 			)
 		)
+		(property "MPN" "DRV8251ADDAR"
+			(at 139.7 69.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "Brushed DC Motor Driver, PWM Control, 48V, 4.1A peak, Current mirror IPROPI, HTSOP-8"
-			(at 154.94 69.85 0)
+			(at 139.7 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1751,7 +1783,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 125.73 63.5 0)
+		(at 73.66 63.5 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1759,10 +1791,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30a00001-0001-4000-8000-000000000010")
-		(property "Reference" "C33" (at 128.27 62.23 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "22uF" (at 128.27 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder" (at 125.73 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "~" (at 125.73 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C33" (at 81.28 62.23 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "22uF" (at 81.28 64.77 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder" (at 73.66 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 73.66 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "30a00001-0001-4000-8000-000000000011"))
 		(pin "2" (uuid "30a00001-0001-4000-8000-000000000012"))
 		(instances
@@ -1770,10 +1802,14 @@
 				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "C33") (unit 1))
 			)
 		)
+		(property "MPN" "MSASG32MSB5226MPNA01"
+			(at 73.66 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 133.35 63.5 0)
+		(at 91.44 63.5 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1781,10 +1817,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30a00001-0001-4000-8000-000000000020")
-		(property "Reference" "C34" (at 135.89 62.23 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "100nF" (at 135.89 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" (at 133.35 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "~" (at 133.35 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C34" (at 99.06 62.23 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100nF" (at 99.06 64.77 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" (at 91.44 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 91.44 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "30a00001-0001-4000-8000-000000000021"))
 		(pin "2" (uuid "30a00001-0001-4000-8000-000000000022"))
 		(instances
@@ -1792,21 +1828,25 @@
 				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "C34") (unit 1))
 			)
 		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 91.44 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 241.30 172.72 0)
+		(at 137.16 119.38 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b54a14e7-a63b-4db4-99ce-5fc555ff3699")
-		(property "Reference" "TP14" (at 241.30 170.72 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "TP_PWM1" (at 241.30 174.72 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 241.30 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "~" (at 241.30 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Reference" "TP14" (at 143.51 118.11 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TP_PWM1" (at 143.51 120.65 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 137.16 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 137.16 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "a2f165ff-e9b6-4e01-b537-8e2785dfbf28"))
 		(instances
 			(project "X19-Float-Board"
@@ -1815,31 +1855,31 @@
 		)
 	)
 	(label "Motor PWM1"
-		(at 236.22 172.72 180)
+		(at 132.08 119.38 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "6880bafd-bccc-46a1-bac8-3f78dda65977")
 	)
 	(wire
 		(pts
-			(xy 236.22 172.72) (xy 241.30 172.72)
+			(xy 132.08 119.38) (xy 137.16 119.38)
 		)
 		(stroke (width 0) (type default))
 		(uuid "e178561b-b7a2-41be-b68e-86600908fe6c")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 241.30 180.34 0)
+		(at 137.16 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48f6e953-a2e7-4101-9591-22a63538f56d")
-		(property "Reference" "TP15" (at 241.30 178.34 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "TP_PWM2" (at 241.30 182.34 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 241.30 180.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "~" (at 241.30 180.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Reference" "TP15" (at 143.51 133.35 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TP_PWM2" (at 143.51 135.89 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 137.16 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 137.16 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "a0d757a0-b022-4d91-9f69-e47f2d10931d"))
 		(instances
 			(project "X19-Float-Board"
@@ -1848,25 +1888,25 @@
 		)
 	)
 	(label "Motor PWM2"
-		(at 236.22 180.34 180)
+		(at 132.08 134.62 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "19374a72-cca4-42fa-88af-3745d9a41f49")
 	)
 	(wire
 		(pts
-			(xy 236.22 180.34) (xy 241.30 180.34)
+			(xy 132.08 134.62) (xy 137.16 134.62)
 		)
 		(stroke (width 0) (type default))
 		(uuid "b4e7d002-8ff5-43d3-a102-782434931ac7")
 	)
 	(label "IPROPI_RAW"
-		(at 165.10 74.93 0)
-		(effects (font (size 1.27 1.27)) (justify left))
+		(at 149.86 74.93 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "ae6a74b3-ce8d-4181-803c-0faf9e6e1770")
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 205.74 176.53 0)
+		(at 59.69 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1875,23 +1915,27 @@
 		(dnp no)
 		(uuid "941ac05d-2ba0-4b93-aa43-6d4e3cd160dd")
 		(property "Reference" "R40"
-			(at 207.74 175.53 0)
+			(at 66.04 121.92 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "100k"
-			(at 207.74 177.53 0)
+		(property "Value" "2.2k"
+			(at 66.04 124.46 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 205.74 176.53 0) (hide yes)
+			(at 59.69 123.19 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" "~"
-			(at 205.74 176.53 0) (hide yes)
+			(at 59.69 123.19 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
+		(property "MPN" "RC0603FR-132K2P"
+			(at 59.69 123.19 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "Motor PWM1 pull-down"
-			(at 205.74 176.53 0) (hide yes)
+			(at 59.69 123.19 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1" (uuid "8a6d903f-5ea5-460b-b4a0-6a68cbcf143e"))
@@ -1906,14 +1950,14 @@
 		)
 	)
 	(label "Motor PWM1"
-		(at 200.66 172.72 180)
+		(at 54.61 119.38 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "32b6820a-165d-438c-8b9f-60119a61592f")
 	)
-	(wire (pts (xy 200.66 172.72) (xy 205.74 172.72)) (stroke (width 0) (type default)) (uuid "88af6c67-fcb0-4469-8f36-e0a07db92439"))
+	(wire (pts (xy 54.61 119.38) (xy 59.69 119.38)) (stroke (width 0) (type default)) (uuid "88af6c67-fcb0-4469-8f36-e0a07db92439"))
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 180.34 0)
+		(at 59.69 127.0 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1922,19 +1966,19 @@
 		(dnp no)
 		(uuid "b3b99bab-a543-443e-97b1-0fca5e2de6c2")
 		(property "Reference" "#PWR0930"
-			(at 205.74 186.69 0) (hide yes)
+			(at 59.69 133.35 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "GND"
-			(at 205.74 184.15 0)
+			(at 59.69 130.81 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 205.74 180.34 0) (hide yes)
+			(at 59.69 127.0 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 205.74 180.34 0) (hide yes)
+			(at 59.69 127.0 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1" (uuid "d6ae5e1f-03c6-4e3c-a005-9982d47cbda6"))
@@ -1949,7 +1993,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 218.44 176.53 0)
+		(at 90.17 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1958,23 +2002,27 @@
 		(dnp no)
 		(uuid "f0d630c6-2a04-4437-ad1f-d4899ff1e443")
 		(property "Reference" "R41"
-			(at 220.44 175.53 0)
+			(at 96.52 121.92 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "100k"
-			(at 220.44 177.53 0)
+		(property "Value" "2.2k"
+			(at 96.52 124.46 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 218.44 176.53 0) (hide yes)
+			(at 90.17 123.19 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" "~"
-			(at 218.44 176.53 0) (hide yes)
+			(at 90.17 123.19 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
+		(property "MPN" "RC0603FR-132K2P"
+			(at 90.17 123.19 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "Motor PWM2 pull-down"
-			(at 218.44 176.53 0) (hide yes)
+			(at 90.17 123.19 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1" (uuid "76979805-78cc-4ca4-aba3-5982f5d766db"))
@@ -1989,14 +2037,14 @@
 		)
 	)
 	(label "Motor PWM2"
-		(at 213.36 172.72 180)
+		(at 85.09 119.38 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "531e6829-c0b9-459c-9d60-6d56ceedd64f")
 	)
-	(wire (pts (xy 213.36 172.72) (xy 218.44 172.72)) (stroke (width 0) (type default)) (uuid "589df13c-2694-4ea2-8f1b-c476cf6a9cee"))
+	(wire (pts (xy 85.09 119.38) (xy 90.17 119.38)) (stroke (width 0) (type default)) (uuid "589df13c-2694-4ea2-8f1b-c476cf6a9cee"))
 	(symbol
 		(lib_id "power:GND")
-		(at 218.44 180.34 0)
+		(at 90.17 127.0 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2005,19 +2053,19 @@
 		(dnp no)
 		(uuid "e851d2d8-9177-4a4e-b277-6addd09b4ee0")
 		(property "Reference" "#PWR0931"
-			(at 218.44 186.69 0) (hide yes)
+			(at 90.17 133.35 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "GND"
-			(at 218.44 184.15 0)
+			(at 90.17 130.81 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 218.44 180.34 0) (hide yes)
+			(at 90.17 127.0 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 218.44 180.34 0) (hide yes)
+			(at 90.17 127.0 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1" (uuid "3486280f-c2dc-4acd-82c7-c5f858ac8825"))
@@ -2031,28 +2079,28 @@
 		)
 	)
 	(label "IPROPI_RAW"
-		(at 200.66 152.40 180)
+		(at 191.77 120.65 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "4e629c8d-73d0-40eb-980f-a95cf8ded60a")
 	)
-	(wire (pts (xy 200.66 152.40) (xy 205.74 152.40)) (stroke (width 0) (type default)) (uuid "6c11e402-6111-47ec-a6bb-3b1612c92765"))
-	(wire (pts (xy 205.74 152.40) (xy 210.82 152.40)) (stroke (width 0) (type default)) (uuid "40324071-acac-49e8-8118-6cf864831f57"))
-	(junction (at 205.74 152.40) (diameter 0) (color 0 0 0 0) (uuid "d94682f0-5e8b-427b-91a0-dba43ae42ca2"))
-	(wire (pts (xy 205.74 152.40) (xy 205.74 147.32)) (stroke (width 0) (type default)) (uuid "d95677c4-c342-4cae-88f4-5af097c48c8b"))
+	(wire (pts (xy 191.77 120.65) (xy 196.85 120.65)) (stroke (width 0) (type default)) (uuid "6c11e402-6111-47ec-a6bb-3b1612c92765"))
+	(wire (pts (xy 196.85 120.65) (xy 201.93 120.65)) (stroke (width 0) (type default)) (uuid "40324071-acac-49e8-8118-6cf864831f57"))
+	(junction (at 196.85 120.65) (diameter 0) (color 0 0 0 0) (uuid "d94682f0-5e8b-427b-91a0-dba43ae42ca2"))
+	(wire (pts (xy 196.85 120.65) (xy 196.85 115.57)) (stroke (width 0) (type default)) (uuid "d95677c4-c342-4cae-88f4-5af097c48c8b"))
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 205.74 147.32 0)
+		(at 196.85 115.57 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4a59a81-827e-4e78-8460-a3241b6780fa")
-		(property "Reference" "TP16" (at 205.74 144.32 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "TP_IPROPI" (at 205.74 142.32 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 205.74 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "~" (at 205.74 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Reference" "TP16" (at 190.5 113.03 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TP_IPROPI" (at 190.5 115.57 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 196.85 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 196.85 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "46ff8b88-2b42-4012-b882-0b2156302b09"))
 		(instances
 			(project "X19-Float-Board"
@@ -2062,7 +2110,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 214.63 152.40 90)
+		(at 205.74 120.65 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2071,23 +2119,27 @@
 		(dnp no)
 		(uuid "f47c6a06-4bb6-4b55-a03d-118694b6bb2e")
 		(property "Reference" "R42"
-			(at 214.63 149.86 0)
+			(at 205.74 116.84 90)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "10k"
-			(at 214.63 154.94 0)
+		(property "Value" "22k"
+			(at 205.74 123.825 90)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 214.63 152.40 0) (hide yes)
+			(at 205.74 120.65 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" "~"
-			(at 214.63 152.40 0) (hide yes)
+			(at 205.74 120.65 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
+		(property "MPN" "RT0603DRD0722KL"
+			(at 205.74 120.65 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "IPROPI ADC series protection resistor"
-			(at 214.63 152.40 0) (hide yes)
+			(at 205.74 120.65 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1" (uuid "d0b87f05-0ed7-4f5f-aa6f-71c431d61127"))
@@ -2101,12 +2153,12 @@
 			)
 		)
 	)
-	(wire (pts (xy 218.44 152.40) (xy 223.52 152.40)) (stroke (width 0) (type default)) (uuid "d33c55f9-7e73-473a-ac6b-056048a920ab"))
-	(wire (pts (xy 223.52 152.40) (xy 228.60 152.40)) (stroke (width 0) (type default)) (uuid "06400198-b616-451d-b60e-6aad1ecf50cf"))
-	(junction (at 223.52 152.40) (diameter 0) (color 0 0 0 0) (uuid "3ff49e08-25f5-4af1-a3c6-b6271eebc2d8"))
+	(wire (pts (xy 209.55 120.65) (xy 214.63 120.65)) (stroke (width 0) (type default)) (uuid "d33c55f9-7e73-473a-ac6b-056048a920ab"))
+	(wire (pts (xy 214.63 120.65) (xy 219.71 120.65)) (stroke (width 0) (type default)) (uuid "06400198-b616-451d-b60e-6aad1ecf50cf"))
+	(junction (at 214.63 120.65) (diameter 0) (color 0 0 0 0) (uuid "3ff49e08-25f5-4af1-a3c6-b6271eebc2d8"))
 	(symbol
 		(lib_id "Device:C")
-		(at 223.52 156.21 0)
+		(at 214.63 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2114,10 +2166,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e6e418b-8130-43e6-b0ea-c7fd458d3319")
-		(property "Reference" "C35" (at 226.06 154.94 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "100nF" (at 226.06 157.48 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" (at 223.52 156.21 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "~" (at 223.52 156.21 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C35" (at 220.98 123.19 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "47nF" (at 220.98 125.73 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" (at 214.63 124.46 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 214.63 124.46 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "279bf411-ad07-495b-9d78-56d070e0cd4b"))
 		(pin "2" (uuid "1c126115-de31-41e0-8dd0-6f96589f931b"))
 		(instances
@@ -2125,10 +2177,14 @@
 				(path "/00000000-0000-0000-0000-000060e6118b/9d43548c-72e6-48dc-8947-3d07e1d2f4c8" (reference "C35") (unit 1))
 			)
 		)
+		(property "MPN" "C0603C473K4RECAUTO"
+			(at 214.63 124.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 160.02 0)
+		(at 214.63 128.27 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2137,19 +2193,19 @@
 		(dnp no)
 		(uuid "803fcf19-940d-4808-8444-5aa8fd6b1b8a")
 		(property "Reference" "#PWR0932"
-			(at 223.52 166.37 0) (hide yes)
+			(at 214.63 134.62 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "GND"
-			(at 223.52 163.83 0)
+			(at 214.63 132.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 223.52 160.02 0) (hide yes)
+			(at 214.63 128.27 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 223.52 160.02 0) (hide yes)
+			(at 214.63 128.27 0) (hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1" (uuid "f4213e87-743a-4531-98d0-57aa4d06cfd6"))
@@ -2164,8 +2220,19 @@
 	)
 	(hierarchical_label "IPROPI"
 		(shape output)
-		(at 228.60 152.40 0)
+		(at 219.71 120.65 0)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "4050688e-5cf0-48bb-a6bd-a609ae5aa7e5")
 	)
+	(text "Pump drive  /  DRV8251A" (exclude_from_sim no) (at 22.86 22.86 0) (effects (font (size 1.95 1.95) (bold yes)) (justify left bottom)) (uuid "d97b2147-1963-53c1-806f-f66abf190122"))
+	(wire (pts (xy 149.86 64.77) (xy 173.99 64.77)) (stroke (width 0) (type default)) (uuid "58864ea6-e4b5-58e6-8cd7-3c2b280ab0aa"))
+	(wire (pts (xy 149.86 67.31) (xy 173.99 67.31)) (stroke (width 0) (type default)) (uuid "6d0b4a7f-461e-5dc8-a3a0-1268eaa65415"))
+	(wire (pts (xy 149.86 74.93) (xy 173.99 74.93)) (stroke (width 0) (type default)) (uuid "29bb0cb2-6baf-5a0d-b6fc-488f590b8194"))
+	(text "Inputs and pull-downs" (exclude_from_sim no) (at 22.86 104.14 0) (effects (font (size 1.95 1.95) (bold yes)) (justify left bottom)) (uuid "976f429c-4fd3-5aaf-9a95-6f294d229340"))
+	(text "Current monitor" (exclude_from_sim no) (at 168.91 104.14 0) (effects (font (size 1.95 1.95) (bold yes)) (justify left bottom)) (uuid "2442e3e9-892d-5915-ab27-3e3968c18758"))
+	(text "R3, R42 and C35 give a nominal 1.09 ms time constant." (exclude_from_sim no) (at 168.91 139.7 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "457d0e4b-ae88-5220-850d-89663d54029a"))
+	(text "TP16 is the unfiltered current signal." (exclude_from_sim no) (at 168.91 146.05 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "d650eed1-f9a0-5c39-bb88-b9d629645fb6"))
+	(text "J7 pin 1 connects to OUT2. J7 pin 2 connects to OUT1." (exclude_from_sim no) (at 31.75 162.56 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "8efcfaf8-02c2-5b29-977e-5a5455ea35af"))
+	(text "IN1 high and IN2 low make pin 2 positive relative to pin 1." (exclude_from_sim no) (at 31.75 168.91 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "27b34db4-0bdd-515f-9f95-440e3bbdd776"))
+	(text "At 3.3 V reference and 1575 uA/A nominal gain, R3 sets a 1.69 A trip threshold." (exclude_from_sim no) (at 31.75 175.26 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "ecb9f883-ae1f-5c6b-9254-59b0e2a3e1a2"))
 )

@@ -434,6 +434,203 @@
 			)
 			(embedded_fonts no)
 		)
+	
+		(symbol "Mechanical:Fiducial"
+				(exclude_from_sim no)
+				(in_bom no)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "FID"
+					(at 0 5.08 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "Fiducial"
+					(at 0 3.175 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Fiducial Marker"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "fiducial marker"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "Fiducial*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "Fiducial_0_1"
+					(circle
+						(center 0 0)
+						(radius 1.27)
+						(stroke
+							(width 0.508)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+	
+		(symbol "Mechanical:MountingHole"
+				(pin_names
+					(offset 1.016)
+				)
+				(exclude_from_sim no)
+				(in_bom no)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "H"
+					(at 0 5.08 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "MountingHole"
+					(at 0 3.175 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Mounting Hole without connection"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "mounting hole"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "MountingHole*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "MountingHole_0_1"
+					(circle
+						(center 0 0)
+						(radius 1.27)
+						(stroke
+							(width 1.27)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
 	)
 	(junction
 		(at 69.85 74.93)
@@ -471,24 +668,14 @@
 		(color 0 0 0 0)
 		(uuid "aba6b51d-df93-4ba4-9ef7-8a06d56d19c0")
 	)
-	(junction
-		(at 96.52 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b2cf1b55-e865-48bc-bc39-274626e117b2")
-	)
+	
 	(junction
 		(at 55.88 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c653a05c-5e0b-48ff-aefb-68dea76cf55a")
 	)
-	(junction
-		(at 100.33 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fa1db69a-60b3-45c2-8ad7-a4fc928d93f9")
-	)
+	
 	(junction
 		(at 105.41 81.28)
 		(diameter 0)
@@ -555,16 +742,7 @@
 		)
 		(uuid "1abba4a9-fab6-49c8-887a-9eeed4a6fb1b")
 	)
-	(wire
-		(pts
-			(xy 96.52 48.26) (xy 96.52 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b0fd641-ed36-4b81-8deb-2d6c430c555d")
-	)
+	
 	(wire
 		(pts
 			(xy 90.17 67.31) (xy 90.17 96.52)
@@ -595,26 +773,8 @@
 		)
 		(uuid "2efb9380-2358-48d0-83e5-a4fe55642954")
 	)
-	(wire
-		(pts
-			(xy 100.33 77.47) (xy 100.33 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "312977b9-0aa4-44de-9827-c8843fb6180b")
-	)
-	(wire
-		(pts
-			(xy 96.52 59.69) (xy 96.52 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "339dd061-746c-47e0-a367-9922cc8ce06c")
-	)
+	
+	
 	(wire
 		(pts
 			(xy 55.88 85.09) (xy 110.49 85.09)
@@ -645,16 +805,7 @@
 		)
 		(uuid "4e1ca077-570f-4608-a1f5-bbb862ccd1a5")
 	)
-	(wire
-		(pts
-			(xy 100.33 52.07) (xy 100.33 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ede9529-f486-4605-b030-bef4abb1938e")
-	)
+	
 	(wire
 		(pts
 			(xy 160.02 59.69) (xy 184.15 59.69)
@@ -685,16 +836,7 @@
 		)
 		(uuid "5f8adf6d-daff-4813-8bc6-d1f5dfca31b6")
 	)
-	(wire
-		(pts
-			(xy 100.33 63.5) (xy 100.33 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69a35351-388a-4d07-9e74-686106173cc0")
-	)
+	
 	(wire
 		(pts
 			(xy 90.17 101.6) (xy 97.79 101.6)
@@ -745,16 +887,7 @@
 		)
 		(uuid "937db193-96dc-463d-a730-90aa0070b478")
 	)
-	(wire
-		(pts
-			(xy 96.52 81.28) (xy 96.52 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "951777cd-07b7-4370-9170-374497b7454f")
-	)
+	
 	(wire
 		(pts
 			(xy 85.09 101.6) (xy 90.17 101.6)
@@ -875,16 +1008,7 @@
 		)
 		(uuid "ce207649-047b-4625-96e8-29db00b738ca")
 	)
-	(wire
-		(pts
-			(xy 86.36 59.69) (xy 96.52 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfadd2ce-e3a8-4319-aca7-f25c97e5743e")
-	)
+	
 	(wire
 		(pts
 			(xy 160.02 31.75) (xy 184.15 31.75)
@@ -895,16 +1019,7 @@
 		)
 		(uuid "d0077224-4bf7-42f4-b68c-fcc81c51a01c")
 	)
-	(wire
-		(pts
-			(xy 86.36 63.5) (xy 100.33 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4b81054-cf89-4a3d-8b3d-c45079ef1637")
-	)
+	
 	(wire
 		(pts
 			(xy 160.02 52.07) (xy 184.15 52.07)
@@ -1126,25 +1241,23 @@
 		(dnp no)
 		(uuid "31080d8b-0151-4c8a-bc7a-415589e21832")
 		(property "Reference" "C28"
-			(at 72.136 81.28 0)
+			(at 62.23 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "4.7µF"
-			(at 72.644 83.058 0)
+			(at 62.23 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -1168,6 +1281,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "C2012X7R1V475K125AC"
+			(at 69.85 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 69.85 81.28 0)
@@ -1374,7 +1491,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "5.6k"
 			(at 111.76 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1406,6 +1523,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "RC0603FR-075K6L"
+			(at 109.22 92.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 109.22 92.71 0)
@@ -1489,6 +1610,10 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1V475K125AC"
+			(at 55.88 60.96 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 55.88 60.96 0)
 			(hide yes)
@@ -1571,6 +1696,10 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603DRD0710KL"
+			(at 90.17 99.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Description" "Resistor, small US symbol"
 			(at 90.17 99.06 0)
 			(hide yes)
@@ -1610,7 +1739,7 @@
 		(fields_autoplaced yes)
 		(uuid "ac1d2b13-b36f-47ee-b069-45d4f5abc624")
 		(property "Reference" "R17"
-			(at 107.95 97.7899 0)
+			(at 99.06 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1620,8 +1749,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
-			(at 107.95 100.3299 0)
+		(property "Value" "5.6k"
+			(at 99.06 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1652,6 +1781,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "RC0603FR-075K6L"
+			(at 105.41 99.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 105.41 99.06 0)
@@ -1734,6 +1867,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "0603YD475MAT2A"
+			(at 55.88 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 55.88 52.07 0)
@@ -1829,7 +1966,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWR SCL" output
+		(pin "PWR SCL" input
 			(at 86.36 63.5 0)
 			(uuid "f49dde46-52a8-4501-8956-6b6eba3fbea9")
 			(effects
@@ -1839,7 +1976,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWR SDA" output
+		(pin "PWR SDA" bidirectional
 			(at 86.36 59.69 0)
 			(uuid "b1f6a0f9-294e-4535-a086-c73ee71dc859")
 			(effects
@@ -1885,7 +2022,7 @@
 			)
 		)
 		(property "Sheetfile" "sensor.kicad_sch"
-			(at 71.12 42.4946 0)
+			(at 52.07 42.4946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1961,7 +2098,7 @@
 			)
 		)
 		(property "Sheetfile" "Motor.kicad_sch"
-			(at 184.15 42.4946 0)
+			(at 157.48 42.4946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2047,7 +2184,7 @@
 				(justify left top)
 			)
 		)
-		(pin "I2C SCL" input
+		(pin "I2C SCL" bidirectional
 			(at 110.49 77.47 180)
 			(uuid "d73a76b4-6444-4d3f-a93c-ee26a9392699")
 			(effects
@@ -2057,7 +2194,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C SDA" input
+		(pin "I2C SDA" bidirectional
 			(at 110.49 81.28 180)
 			(uuid "4c8ee03c-dfbd-4a5c-8a1d-b7f04c23aca7")
 			(effects
@@ -2147,7 +2284,7 @@
 				(justify right)
 			)
 		)
-		(pin "RF NSS" input
+		(pin "RF NSS" output
 			(at 160.02 59.69 0)
 			(uuid "ec93c2d0-9b4a-4901-868c-6fa4ba80f9cb")
 			(effects
@@ -2157,7 +2294,7 @@
 				(justify right)
 			)
 		)
-		(pin "RF RST" input
+		(pin "RF RST" output
 			(at 160.02 63.5 0)
 			(uuid "652636e0-8256-479f-96a4-985b9e22602e")
 			(effects
@@ -2167,7 +2304,7 @@
 				(justify right)
 			)
 		)
-		(pin "RF SCK" input
+		(pin "RF SCK" output
 			(at 160.02 67.31 0)
 			(uuid "ca14f633-de13-4134-931c-14d98edd0916")
 			(effects
@@ -2193,6 +2330,17 @@
 					(page "2")
 				)
 			)
+		)
+	
+		(pin "PWR SCL" bidirectional
+			(at 110.49 63.5 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "a82147bb-49ce-44f4-967b-13df1a0866d0")
+		)
+		(pin "PWR SDA" bidirectional
+			(at 110.49 59.69 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "42178ba1-804f-4e66-a67c-ec83182a9ced")
 		)
 	)
 	(sheet
@@ -2233,7 +2381,7 @@
 				(justify left top)
 			)
 		)
-		(pin "RF INT" input
+		(pin "RF INT" output
 			(at 184.15 48.26 180)
 			(uuid "52178f93-4a18-4c55-9168-bd70d5ea8e54")
 			(effects
@@ -2243,7 +2391,7 @@
 				(justify left)
 			)
 		)
-		(pin "RF MISO" input
+		(pin "RF MISO" output
 			(at 184.15 52.07 180)
 			(uuid "43d5b123-e391-4118-8492-314694bc977e")
 			(effects
@@ -2253,7 +2401,7 @@
 				(justify left)
 			)
 		)
-		(pin "RF MOSI" output
+		(pin "RF MOSI" input
 			(at 184.15 55.88 180)
 			(uuid "1607b532-99fa-41a6-acef-1670e2ed1b9a")
 			(effects
@@ -2339,7 +2487,7 @@
 				(justify left top)
 			)
 		)
-		(pin "3.3 V" input
+		(pin "3.3 V" output
 			(at 53.34 48.26 0)
 			(uuid "e5c9b361-4cd2-437d-8be2-c22f731e36ff")
 			(effects
@@ -2393,4 +2541,289 @@
 		)
 	)
 	(embedded_fonts no)
+
+	(wire (pts (xy 96.52 81.28) (xy 96.52 35.56))
+		(stroke (width 0) (type default))
+		(uuid "9256b70c-2d5e-471b-9b5f-9a10efffc424")
+	)
+
+	(wire (pts (xy 100.33 77.47) (xy 100.33 39.37))
+		(stroke (width 0) (type default))
+		(uuid "245fb876-9845-4f18-9d51-26dd9c8e7e21")
+	)
+
+	(wire (pts (xy 86.36 63.5) (xy 110.49 63.5))
+		(stroke (width 0) (type default))
+		(uuid "570f32b6-47a5-469c-bdc6-246d0b764121")
+	)
+
+	(wire (pts (xy 86.36 59.69) (xy 110.49 59.69))
+		(stroke (width 0) (type default))
+		(uuid "4d4a88a6-382f-408c-bcc2-bc8b53ebc0fa")
+	)
+
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 30.48 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd8e9e26-9012-48be-b77b-c05cd975690f")
+		(property "Reference" "FID1"
+			(at 31.75 129.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Fiducial"
+			(at 31.75 132.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 30.48 130.81 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 30.48 130.81 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b"
+					(reference "FID1")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 62.23 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c91cfb7-a50b-4eab-9d8d-04931fd56391")
+		(property "Reference" "FID2"
+			(at 63.5 129.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Fiducial"
+			(at 63.5 132.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 62.23 130.81 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 62.23 130.81 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b"
+					(reference "FID2")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 93.98 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4ed9ac7-010e-42dc-8049-8014fbd5c080")
+		(property "Reference" "FID3"
+			(at 95.25 129.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Fiducial"
+			(at 95.25 132.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 93.98 130.81 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 93.98 130.81 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b"
+					(reference "FID3")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 30.48 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e14e6ec-4dbc-484d-95e6-899526a792da")
+		(property "Reference" "H1"
+			(at 31.75 142.24 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "MountingHole"
+			(at 31.75 144.78 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 30.48 143.51 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 30.48 143.51 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 62.23 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "891e5e21-11d5-4b9b-b73b-8d819aebba7b")
+		(property "Reference" "H2"
+			(at 63.5 142.24 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "MountingHole"
+			(at 63.5 144.78 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 62.23 143.51 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 62.23 143.51 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 93.98 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66042ac9-2996-45a8-93e8-ad40f34e92f3")
+		(property "Reference" "H3"
+			(at 95.25 142.24 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "MountingHole"
+			(at 95.25 144.78 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 93.98 143.51 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 93.98 143.51 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 125.73 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ee59447-6648-4702-9eea-528ed3be0714")
+		(property "Reference" "H4"
+			(at 127.0 142.24 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "MountingHole"
+			(at 127.0 144.78 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 125.73 143.51 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 125.73 143.51 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(instances
+			(project "X19-Float-Board"
+				(path "/00000000-0000-0000-0000-000060e6118b"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "X19 Float  /  System connections" (exclude_from_sim no) (at 21.59 20.32 0) (effects (font (size 1.95 1.95) (bold yes)) (justify left bottom)) (uuid "de8fb803-4613-5eee-9588-c43712adc447"))
+	(text "Mechanical references" (exclude_from_sim no) (at 21.59 119.38 0) (effects (font (size 1.95 1.95) (bold yes)) (justify left bottom)) (uuid "ca897e2b-6d7b-593e-9e48-e7db785408b7"))
+	(text "Power and telemetry" (exclude_from_sim no) (at 213.36 31.75 0) (effects (font (size 1.95 1.95) (bold yes)) (justify left bottom)) (uuid "f839726e-70d7-5999-aaa9-cac7c52e4f0a"))
+	(text "J5 battery input through Q2 and Q1" (exclude_from_sim no) (at 213.36 40.64 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "58285607-0412-5d84-94b5-1fe1179c8632"))
+	(text "R1 senses the motor and converter load." (exclude_from_sim no) (at 213.36 46.99 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "211fafc1-4773-5eb8-8dec-e14ada418392"))
+	(text "The 12 V net follows the battery voltage." (exclude_from_sim no) (at 213.36 53.34 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "e3140b1f-8888-5858-a754-948f32e34256"))
+	(text "USB powers logic only. It has priority at U7." (exclude_from_sim no) (at 213.36 59.69 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "64bf2b46-2771-5c81-b6a7-706029c049c2"))
+	(text "Interfaces" (exclude_from_sim no) (at 213.36 77.47 0) (effects (font (size 1.95 1.95) (bold yes)) (justify left bottom)) (uuid "a8eb8755-e4bf-5510-b57b-24ae994a5912"))
+	(text "J8 depth sensor on I2C1  /  PB8 and PB9" (exclude_from_sim no) (at 213.36 86.36 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "efea1f54-62ba-54e9-b18d-2553128ef446"))
+	(text "U3 INA237 on I3C1 in legacy I2C mode" (exclude_from_sim no) (at 213.36 92.71 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "d8b162ab-db23-5c70-b3b0-76d247e63fd6"))
+	(text "U1 radio on SPI2  /  PB12 through PB15" (exclude_from_sim no) (at 213.36 99.06 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "29dcd185-023d-5bc3-953c-b1a8aa77d1d0"))
+	(text "J7 pump drive from U9  /  TIM2 channels 2 and 3" (exclude_from_sim no) (at 213.36 105.41 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "11034737-2fde-5e0c-9475-401b8d09962b"))
+	(text "J11 light input on PA4  /  ADC1 channel 4" (exclude_from_sim no) (at 213.36 111.76 0) (effects (font (size 1.42 1.42)) (justify left bottom)) (uuid "d144c774-3ee6-541f-bd48-6cca0142a40a"))
 )

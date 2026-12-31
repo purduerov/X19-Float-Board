@@ -1,65 +1,30 @@
 # X19 Float Board
 
-The Float Board manages buoyancy systems, motor drivers, sensor telemetry, and power distribution for the Purdue ROV X19 vehicle.
+The Purdue ROV X19 Float and Surface builds use the same four-layer PCB with different fitted components. This is the **Rev E engineering review** with the original two-sided silkscreen. Use the [schematic](X19-Float-Board.kicad_sch) and [layout](X19-Float-Board.kicad_pcb) together.
 
----
+## Review the design
 
-## 🚀 Quickstart: Opening the Project (Recommended)
+- [Pump wiring and bench checks](docs/pump-interface.md) cover the PB1 and PB2 drive signals, PB0 current measurement and the J7 connector.
+- [Battery input](docs/input-switch-trial.md) covers the switch circuit and component orientation. J5 takes either the charger SYS lead or the fused battery lead. Disconnect SYS before using the direct battery connection.
+- [USB input](docs/usb-trial.md) covers the pulse-rated 1 Ω R52 and 2.2 µF C31 used on both builds. Surface uses USB power only.
+- Check J8 seating, J7 cable access and J5 polarity on the first article. J5 and J7 accept the same plug. Label the harnesses before applying power.
 
-**Always open the project using the 1-click launcher:**
+## Open in KiCad 10
 
-* **Windows:** Double-click `LAUNCH_KICAD.bat`
-* **macOS / Linux:** Run `./LAUNCH_KICAD.sh`
-
-### What the Launcher Does Automatically:
-1. ⚙️ **Configures Git Hooks & Clean Filters:** Sets up Git to strip volatile viewport/zoom coordinates on every commit, preventing merge conflicts.
-2. 🔄 **Auto-Updates Component Library:** Pulls the freshest symbols, footprints, and 3D models from `purdue-rov-kicad-lib` before opening.
-3. 📐 **Opens KiCad:** Launches `X19-Float-Board.kicad_pro` with all 6 central library categories pre-linked.
-
----
-
-## Cloning the Repository
-Clone recursively to ensure the central component library is initialized:
-```bash
-git clone --recursive https://github.com/purduerov/X19-Float-Board.git
+```sh
+git clone --recurse-submodules https://github.com/purduerov/X19-Float-Board.git
 cd X19-Float-Board
 ```
 
-## Central Component Library & Manager GUI
+Launch with `LAUNCH_KICAD.bat` on Windows or `./LAUNCH_KICAD.sh` on macOS or Linux. The project uses the shared library in `libs/purdue-rov-kicad-lib` and board-specific parts in [CustomComponents](CustomComponents). The project rules are in [X19-Float-Board.kicad_dru](X19-Float-Board.kicad_dru).
 
-The project links to the central `purdue-rov-kicad-lib` submodule mapped across 6 categories in `sym-lib-table` and `fp-lib-table`:
-- `rov_passives`: Resistors, capacitors, inductors, crystals
-- `rov_power`: Voltage regulators, buck/boost converters, MOSFETs, diodes
-- `rov_logic`: MCUs, logic ICs, op-amps, drivers, level shifters
-- `rov_connectors`: Power terminals, XT60, headers, USB, JST connectors
-- `rov_sensors`: IMUs, temperature, pressure sensors
-- `rov_mech`: Mounting holes, standoffs, test points
+The root sheet links [power](pwr.kicad_sch), [MCU](stm32.kicad_sch), [motor](Motor.kicad_sch), [sensors](sensor.kicad_sch), [telemetry](TELEM.kicad_sch) and [radio](rf.kicad_sch).
 
-### Launching the Library Manager GUI
-To browse parts, inspect footprints, edit properties, or add/delete components in the shared library:
-- **Windows:** Double-click `libs\purdue-rov-kicad-lib\LIBRARY_MANAGER.bat`
-- **macOS / Linux:** Run `./libs/purdue-rov-kicad-lib/LIBRARY_MANAGER.sh`
+## Verify a checkout
 
-## Schematic Hierarchy
+```sh
+kicad-cli sch erc --exit-code-violations -o erc_report.txt X19-Float-Board.kicad_sch
+kicad-cli pcb drc --schematic-parity --exit-code-violations -o drc_report.txt X19-Float-Board.kicad_pcb
+```
 
-The schematic is organized across functional sub-sheets:
-- `X19-Float-Board.kicad_sch`: Root top-level sheet.
-- `pwr.kicad_sch`: Power regulation and distribution.
-- `stm32.kicad_sch`: Main microcontroller circuit and programming interface.
-- `Motor.kicad_sch`: Motor driver stages and control signals.
-- `sensor.kicad_sch`: Environmental and diagnostic sensor telemetry.
-- `rf.kicad_sch`: Wireless/radio transceiver circuitry.
-- `switch.kicad_sch`: Power switching logic.
-
-## Design Rules & Clearances
-
-- High-voltage / high-current motor traces maintain isolation rules configured in `custom_rules.kicad_dru`.
-- All symbols must adhere to central library guidelines.
-
-## Automated CI/CD & DevOps Preflight Checks
-
-All CI/CD automation and tooling are centralized in [`purduerov/pcb-devops`](https://github.com/purduerov/pcb-devops):
-1. **Automated Git Clean Filters:** Configured automatically by `.githooks/pre-commit` to prevent viewport/zoom merge noise.
-2. **KiCad Symbol Linting:** Validates mandatory fields (`MPN`, `Manufacturer`, `Category`, `DigiKey`, `Datasheet`, `Temp_Range`) on all library components.
-3. **ERC & DRC Validation:** Executes Electrical and Design Rules Checks via KiBot in GitHub Actions.
-4. **Artifact Generation:** Automatically exports Schematic PDFs, Board Layout PDFs, and Interactive HTML BOMs on every pull request.
+Keep J5 and J7 disconnected during first logic-only USB tests. Check pump control at reset and boot, USB transients and loaded motor current on the bench before assembling the batch.

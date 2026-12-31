@@ -1,4 +1,5 @@
 (fp_lib_table
+  (lib (name "CustomFootprints")(type "KiCad")(uri "${KIPRJMOD}/CustomComponents/footprints.pretty")(options "")(descr "Float custom footprints"))
   (lib (name "rov_passives")(type "KiCad")(uri "${KIPRJMOD}/libs/purdue-rov-kicad-lib/Footprints/rov_passives.pretty")(options "")(descr "Purdue ROV Passives Footprints"))
   (lib (name "rov_power")(type "KiCad")(uri "${KIPRJMOD}/libs/purdue-rov-kicad-lib/Footprints/rov_power.pretty")(options "")(descr "Purdue ROV Power Footprints"))
   (lib (name "rov_logic")(type "KiCad")(uri "${KIPRJMOD}/libs/purdue-rov-kicad-lib/Footprints/rov_logic.pretty")(options "")(descr "Purdue ROV Logic Footprints"))

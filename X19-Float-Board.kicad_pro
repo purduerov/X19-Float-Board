@@ -946,16 +946,36 @@
       "Net-(J6-DP1)": "length-matched",
       "Net-(J6-DN1)": "length-matched"
     },
-    "records_rev": 3,
+    "records_rev": 10,
     "power_widths": {
-      "/PWR/VBAT_PROT": 0.8,
-      "12 V": 0.8,
-      "/PWR/12 V High": 0.8,
-      "/PWR/VBAT_IN": 0.8,
+      "/PWR/VBAT_PROT": 0.6,
+      "12 V": 0.6,
+      "/PWR/12 V High": 0.6,
+      "/PWR/VBAT_IN": 0.5,
       "3.3 V": 0.4,
-      "5 V": 0.4,
-      "Net-(U7-VIN2)": 0.4,
-      "/stm32/USB 5V": 0.4
+      "5 V": 0.35,
+      "Net-(U7-VIN2)": 0.5,
+      "/stm32/USB 5V": 0.4,
+      "Net-(U5-SW)": 0.5,
+      "GND": 0.25,
+      "/stm32/3V3_MCU": 0.35,
+      "/PWR/USB C 5V": 0.4
+    },
+    "net_impedance": {
+      "Net-(J6-DP1)": {
+        "ohms": 90.0,
+        "differential": true,
+        "pair_gap": 0.25,
+        "coplanar_gap": 0.0,
+        "applied": true
+      },
+      "Net-(J6-DN1)": {
+        "ohms": 90.0,
+        "differential": true,
+        "pair_gap": 0.25,
+        "coplanar_gap": 0.0,
+        "applied": true
+      }
     }
   }
 }
