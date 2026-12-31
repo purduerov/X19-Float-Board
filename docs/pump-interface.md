@@ -1,6 +1,6 @@
-# Float pump interface for revisions B through E
+# Float pump interface for revisions B through F
 
-**Use the matching Rev E parts list and start with one sample.** E uses [the D switch](input-switch-trial.md) and [damped USB input](usb-trial.md). It retains the C connector positions, U12, C40, R45 and the B motor interface. Check the [front artwork and digital revision](front-artwork.md). The pin and route comparison below was made on B against `4cc840f` with copper from `d8c1532`.
+**Use the Rev F parts list and start with one sample.** Rev F retains the [D switch](input-switch-trial.md), [damped USB input](usb-trial.md) and B motor interface. The [expansion headers](expansion-headers.md) changed. Check the [front artwork and digital revision](front-artwork.md). The pin and route comparison below was made on B against `4cc840f` with copper from `d8c1532`.
 
 ## Electrical decision
 
@@ -12,7 +12,7 @@ On the STM32C542CCT6 in LQFP48, the system bootloader can drive PA2 as USART2 TX
 | IN1 | PA1, U2.11 | PB1, U2.19 | TP14, R40.1, U9.3, AF3 TIM8_CH3N |
 | IN2 | PA2, U2.12 | PB2, U2.20 | TP15, R41.1, U9.2, AF3 TIM8_CH4N |
 
-PA0–PA2 and J10.2/.3 are disconnected. J10.7 was already unused. J10.4/.5/.6 retain PA7/PA6/PA5. The radio pinout is unchanged. TP16 remains on raw IPROPI. J7.1 is OUT2 and J7.2 is OUT1.
+PA0–PA2 remain disconnected. The [six-pin layout](expansion-headers.md) puts ground and PA15 on J10.2 and J10.3. J10.4/.5/.6 retain PA7/PA6/PA5. The radio pinout is unchanged. TP16 remains on raw IPROPI. J7.1 is OUT2 and J7.2 is OUT1.
 
 The [STM32C542 datasheet, pp. 41 and 46](https://www.st.com/resource/en/datasheet/stm32c542cc.pdf#page=46) and [reference manual, p. 364](https://www.st.com/resource/en/reference_manual/rm0522-stm32c5-series-armbased-32bit-mcus-stmicroelectronics.pdf#page=364) apply to this package. Select PB0 with `SBS_PMCR.ADC1_IN6_REMAP` bit 2. The default ADC channel samples PA6 on J10.5. Check the polarity, idle state and output enable of the two complementary timer outputs. Keep [LSCO](https://www.st.com/resource/en/reference_manual/rm0522-stm32c5-series-armbased-32bit-mcus-stmicroelectronics.pdf#page=265) and [RTC_OUT2](https://www.st.com/resource/en/reference_manual/rm0522-stm32c5-series-armbased-32bit-mcus-stmicroelectronics.pdf#page=1555) off PB2. No firmware or option bytes have been changed.
 

@@ -765,7 +765,7 @@
 				)
 				(embedded_fonts no)
 			)
-		(symbol "Connector_Generic:Conn_01x08"
+		(symbol "Connector_Generic:Conn_01x06"
 				(pin_names
 					(offset 1.016)
 					(hide yes)
@@ -776,7 +776,7 @@
 				(in_pos_files yes)
 				(duplicate_pin_numbers_are_jumpers no)
 				(property "Reference" "J"
-					(at 0 10.16 0)
+					(at 0 7.62 0)
 					(show_name no)
 					(do_not_autoplace no)
 					(effects
@@ -785,8 +785,8 @@
 						)
 					)
 				)
-				(property "Value" "Conn_01x08"
-					(at 0 -12.7 0)
+				(property "Value" "Conn_01x06"
+					(at 0 -10.16 0)
 					(show_name no)
 					(do_not_autoplace no)
 					(effects
@@ -817,7 +817,7 @@
 						)
 					)
 				)
-				(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 					(at 0 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -850,27 +850,16 @@
 						)
 					)
 				)
-				(symbol "Conn_01x08_1_1"
+				(symbol "Conn_01x06_1_1"
 					(rectangle
-						(start -1.27 8.89)
-						(end 1.27 -11.43)
+						(start -1.27 6.35)
+						(end 1.27 -8.89)
 						(stroke
 							(width 0.254)
 							(type default)
 						)
 						(fill
 							(type background)
-						)
-					)
-					(rectangle
-						(start -1.27 7.747)
-						(end 0 7.493)
-						(stroke
-							(width 0.1524)
-							(type default)
-						)
-						(fill
-							(type none)
 						)
 					)
 					(rectangle
@@ -939,19 +928,8 @@
 							(type none)
 						)
 					)
-					(rectangle
-						(start -1.27 -10.033)
-						(end 0 -10.287)
-						(stroke
-							(width 0.1524)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
 					(pin passive line
-						(at -5.08 7.62 0)
+						(at -5.08 5.08 0)
 						(length 3.81)
 						(name "Pin_1"
 							(effects
@@ -969,7 +947,7 @@
 						)
 					)
 					(pin passive line
-						(at -5.08 5.08 0)
+						(at -5.08 2.54 0)
 						(length 3.81)
 						(name "Pin_2"
 							(effects
@@ -987,7 +965,7 @@
 						)
 					)
 					(pin passive line
-						(at -5.08 2.54 0)
+						(at -5.08 0 0)
 						(length 3.81)
 						(name "Pin_3"
 							(effects
@@ -1005,7 +983,7 @@
 						)
 					)
 					(pin passive line
-						(at -5.08 0 0)
+						(at -5.08 -2.54 0)
 						(length 3.81)
 						(name "Pin_4"
 							(effects
@@ -1023,7 +1001,7 @@
 						)
 					)
 					(pin passive line
-						(at -5.08 -2.54 0)
+						(at -5.08 -5.08 0)
 						(length 3.81)
 						(name "Pin_5"
 							(effects
@@ -1041,7 +1019,7 @@
 						)
 					)
 					(pin passive line
-						(at -5.08 -5.08 0)
+						(at -5.08 -7.62 0)
 						(length 3.81)
 						(name "Pin_6"
 							(effects
@@ -1051,42 +1029,6 @@
 							)
 						)
 						(number "6"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-					)
-					(pin passive line
-						(at -5.08 -7.62 0)
-						(length 3.81)
-						(name "Pin_7"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "7"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-					)
-					(pin passive line
-						(at -5.08 -10.16 0)
-						(length 3.81)
-						(name "Pin_8"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "8"
 							(effects
 								(font
 									(size 1.27 1.27)
@@ -8738,8 +8680,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x08")
-		(at 241.3 119.38 0)
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 241.3 116.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8748,23 +8690,21 @@
 		(uuid "a01d0eca-0815-400d-9ced-cea7c6997b26")
 		(property "Reference" "J9" (at 241.3 104.14 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "EXP_GPIO" (at 241.3 106.68 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" (at 241.3 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "~" (at 241.3 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical" (at 241.3 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 241.3 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "11509d83-0135-438e-8870-4b74969e7c8d"))
 		(pin "2" (uuid "3c05f687-846c-46f3-a2fd-3ae0aa06e42b"))
 		(pin "3" (uuid "123c1fcd-2ae1-422a-98ac-9675b460e856"))
 		(pin "4" (uuid "d7ce7835-77f5-429e-8bf0-e6dad29c5257"))
 		(pin "5" (uuid "92b38d31-d20c-4e66-9772-fd76a345d0fb"))
 		(pin "6" (uuid "c5681ece-9918-46f5-8adb-576fc4ff3ccb"))
-		(pin "7" (uuid "ed7a7313-2fd6-4e8f-aa5f-1393f920ea0a"))
-		(pin "8" (uuid "c04c8e46-42c8-4cfc-8fd3-0fe4eb099ba3"))
 		(instances
 			(project "X19-Float-Board"
 				(path "/00000000-0000-0000-0000-000060e6118b/b8b01d55-3cf7-40b0-9951-5ecee40f8aa9" (reference "J9") (unit 1))
 			)
 		)
-		(property "MPN" "M20-9990846"
-			(at 241.3 119.38 0)
+		(property "MPN" "M20-9990646"
+			(at 241.3 116.84 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
@@ -8816,25 +8756,25 @@
 		)
 	)
 	(label "EXP_PA15"
-		(at 231.14 116.84 180)
+		(at 259.08 116.84 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "e989a8fc-23fd-4d8f-8c0c-7bb316f302cb")
 	)
 	(wire
 		(pts
-			(xy 231.14 116.84) (xy 236.22 116.84)
+			(xy 259.08 116.84) (xy 264.16 116.84)
 		)
 		(stroke (width 0) (type default))
 		(uuid "3d5a1c2b-3d3a-46a8-b665-38f540cdf94b")
 	)
 	(label "EXP_PB3"
-		(at 231.14 119.38 180)
+		(at 231.14 116.84 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "4a9afb1f-62d3-4b49-978a-6e551bad3c17")
 	)
 	(wire
 		(pts
-			(xy 231.14 119.38) (xy 236.22 119.38)
+			(xy 231.14 116.84) (xy 236.22 116.84)
 		)
 		(stroke (width 0) (type default))
 		(uuid "1e086ea4-a6cc-45ca-a00d-f38c7e2a72e6")
@@ -8842,38 +8782,38 @@
 	
 	
 	(label "EXP_PB6"
-		(at 231.14 124.46 180)
+		(at 231.14 119.38 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "14fed712-cc35-4669-8906-43683bdec7c7")
 	)
 	(wire
 		(pts
-			(xy 231.14 124.46) (xy 236.22 124.46)
+			(xy 231.14 119.38) (xy 236.22 119.38)
 		)
 		(stroke (width 0) (type default))
 		(uuid "307f113c-cfd6-4048-b878-5620c3297594")
 	)
 	(label "EXP_PB7"
-		(at 231.14 127.0 180)
+		(at 231.14 121.92 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "bee4cac3-45cd-4806-a059-10027d17d863")
 	)
 	(wire
 		(pts
-			(xy 231.14 127.0) (xy 236.22 127.0)
+			(xy 231.14 121.92) (xy 236.22 121.92)
 		)
 		(stroke (width 0) (type default))
 		(uuid "911b6957-edcf-4572-a3e1-a58b9d7e34ef")
 	)
 	(global_label "5 V"
 		(shape bidirectional)
-		(at 231.14 129.54 180)
+		(at 231.14 124.46 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "bfd1340e-ec61-40f3-aec6-9fc8948d93c1")
 	)
 	(wire
 		(pts
-			(xy 231.14 129.54) (xy 236.22 129.54)
+			(xy 231.14 124.46) (xy 236.22 124.46)
 		)
 		(stroke (width 0) (type default))
 		(uuid "6606d112-bf99-4343-9497-72f6725d8dff")
@@ -8990,8 +8930,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x08")
-		(at 269.24 119.38 0)
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 269.24 116.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9000,23 +8940,21 @@
 		(uuid "10b00001-0001-4000-8000-000000000010")
 		(property "Reference" "J10" (at 269.24 104.14 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "EXP_SPI1_ADC" (at 269.24 106.68 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" (at 269.24 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "~" (at 269.24 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical" (at 269.24 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 269.24 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "10b00001-0001-4000-8000-000000000011"))
 		(pin "2" (uuid "10b00001-0001-4000-8000-000000000012"))
 		(pin "3" (uuid "10b00001-0001-4000-8000-000000000013"))
 		(pin "4" (uuid "10b00001-0001-4000-8000-000000000014"))
 		(pin "5" (uuid "10b00001-0001-4000-8000-000000000015"))
 		(pin "6" (uuid "10b00001-0001-4000-8000-000000000016"))
-		(pin "7" (uuid "10b00001-0001-4000-8000-000000000017"))
-		(pin "8" (uuid "10b00001-0001-4000-8000-000000000018"))
 		(instances
 			(project "X19-Float-Board"
 				(path "/00000000-0000-0000-0000-000060e6118b/b8b01d55-3cf7-40b0-9951-5ecee40f8aa9" (reference "J10") (unit 1))
 			)
 		)
-		(property "MPN" "M20-9990846"
-			(at 269.24 119.38 0)
+		(property "MPN" "M20-9990646"
+			(at 269.24 116.84 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
@@ -9069,30 +9007,26 @@
 		(stroke (width 0) (type default))
 		(uuid "10b00001-0001-4000-8000-000000000036")
 	)
-	(no_connect
-		(at 264.16 127.0)
-		(uuid "aa684a06-8a01-4f5f-9f79-98aeb07837d0")
-	)
 	(wire
 		(pts
-			(xy 254.0 129.54) (xy 264.16 129.54)
+			(xy 247.65 114.3) (xy 264.16 114.3)
 		)
 		(stroke (width 0) (type default))
 		(uuid "10b00001-0001-4000-8000-000000000038")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 254.0 129.54 0)
+		(at 247.65 114.3 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
 		(uuid "10b00001-0001-4000-8000-000000000040")
-		(property "Reference" "#PWR0922" (at 254.0 127.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "GND" (at 254.0 133.35 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 254.0 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "~" (at 254.0 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Reference" "#PWR0922" (at 247.65 112.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 247.65 118.11 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 247.65 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 247.65 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "10b00001-0001-4000-8000-000000000041"))
 		(instances
 			(project "X19-Float-Board"
@@ -9233,7 +9167,6 @@
 		(uuid "5c30d6d4-9f07-43be-a0d0-fe35a70870b7")
 	)
 
-	(no_connect (at 236.22 121.92) (uuid "a0f18749-a7bc-40e4-ab9a-669a9785fa6a"))
 
 	(label "USB_CC2"
 		(at 185.42 137.16 0)
@@ -9511,8 +9444,4 @@
 	(no_connect (at 92.71 50.8) (uuid "4c159377-e6e5-463c-a19a-816e9a1b51e0"))
 
 	(no_connect (at 92.71 53.34) (uuid "e7ac9c9f-d20d-455d-bc04-f15ac310d27a"))
-
-	(no_connect (at 264.16 114.3) (uuid "c8e9a0d8-036d-482f-91a0-a23f4b84e315"))
-
-	(no_connect (at 264.16 116.84) (uuid "82efc7a2-3854-4c9a-b653-cc898a9375c9"))
 )

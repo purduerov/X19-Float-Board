@@ -1,6 +1,6 @@
 # Float input switch trial D
 
-**This is the D battery circuit retained on E.** The following comparison covers D against Rev C at `2f0910f`. The active board uses the [E USB feed, parts and stencil](usb-trial.md). Connector locations, switch cable, polarity and firmware signals are unchanged.
+**Rev F retains the D battery circuit.** The following comparison covers D against Rev C at `2f0910f`. Use the [Rev F assembly guide](front-artwork.md) with the [E USB feed](usb-trial.md). The battery connector, switch cable, polarity and firmware signals are unchanged.
 
 ## Why this circuit
 

@@ -1,6 +1,6 @@
-# USB power on revision E
+# USB power on revisions E and F
 
-**Start with one engineering sample.** Use the [2026-12-31E artwork and matching stencils](front-artwork.md). The digital revision is on the assembly records. E keeps [trial D’s battery switch](input-switch-trial.md), connectors, radio header and pump pin map. Both Float and Surface use the USB changes below. Use a matched E board, parts list and variant stencil.
+**Start with one engineering sample.** Use the [2027-01-01F artwork and matching stencils](front-artwork.md). Rev F retains [the D battery switch](input-switch-trial.md), the radio and pump pin maps, and the USB circuit introduced in E. Both Float and Surface use the USB changes below.
 
 ## Two parts to check
 

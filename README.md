@@ -1,6 +1,6 @@
 # X19 Float Board
 
-The Purdue ROV X19 Float and Surface builds use the same four-layer PCB with different fitted components. The [front artwork and assembly guide](docs/front-artwork.md) identifies **Rev E, 2026-12-31E** and the updated USB connector lands. Use the [schematic](X19-Float-Board.kicad_sch) and [layout](X19-Float-Board.kicad_pcb) together.
+The Purdue ROV X19 Float and Surface builds share the same four-layer PCB. **Rev F, 2027-01-01F** uses [six-pin GPIO and SPI1 headers](docs/expansion-headers.md). Check the [artwork and assembly guide](docs/front-artwork.md) before fitting parts. Use the [schematic](X19-Float-Board.kicad_sch) and [layout](X19-Float-Board.kicad_pcb) together.
 
 ## Review the design
 
