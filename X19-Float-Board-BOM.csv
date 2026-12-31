@@ -21,7 +21,7 @@ Row,Description,Part,References,Value,Footprint,Quantity Per PCB,Status,Datashee
 20,Molex Micro-Fit 3.0 2-pin right-angle PCB header (pump motor),Conn_01x02_Pin,J7,436500200,Molex_43650-0200_Horizontal_FloatEdge,1, ,https://www.molex.com/en-us/products/part-detail-pdf/436500200?display=pdf,0436500200,,,,,,
 21,Photoresistor,R_Photo,J11,B2B-XH-A,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,1, ,,B2B-XH-A(LF)(SN),,,,,,
 22,"JST PH 2-pin side-entry rotary switch header, 2.0 mm pitch",Conn_01x02_Socket,J4,Conn_rotary_switch,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal_FloatEdge,1, ,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf,S2B-PH-K-S(LF)(SN),,,,,,
-23,,Conn_01x08,J9 J10,EXP_GPIO,PinHeader_1x08_P2.54mm_Vertical,2, ,~,M20-9990846,,,,,,
+23,,Conn_01x06,J9 J10,EXP_GPIO,PinHeader_1x06_P2.54mm_Vertical,2, ,~,M20-9990646,,,,,,
 24,"Generic connector, single row, 01x05, script generated",Conn_01x05_Pin,J2,STLINK Connector,PinHeader_1x05_P2.54mm_Vertical,1, ,,M20-9990546,,,,,,
 25,,USB4105-GF-A,J6,USB4105-GF-A,USB4105_GCT_FloatEdge_SolidGround,1, ,USB4105-GF-A,USB4105-GF-A,,,,,,
 26,"Inductor, small symbol",L_Small,L1,15uH,L_Bourns_SRP5030T,1, ,https://www.bourns.com/data/global/pdfs/SRP5030T.pdf,SRP5030T-150M,,,,,,
@@ -64,7 +64,7 @@ Project info:
 Schematic:,X19-Float-Board
 Variant:,default
 Revision:,
-Date:,2026-12-31_16-41-35
+Date:,2026-12-31_19-27-03
 KiCad Version:,10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1
 Statistics:
 Component Groups:,56
