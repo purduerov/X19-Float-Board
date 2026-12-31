@@ -169,17 +169,19 @@
 		(layers "*.Cu" "*.Mask")
 		(uuid "f91bd1c4-9910-462c-90f0-2aff487bf1b2")
 	)
-	(pad "A1-B12" smd rect
-		(at -3.2 -3.4858)
-		(size 0.5842 1.143)
+	(pad "A1-B12" smd roundrect
+		(at -3.2 -3.5308)
+		(size 0.5842 1.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.47)
 		(uuid "7d0106c1-2c51-4e63-be58-1a9320164494")
 		(zone_connect 2)
 	)
-	(pad "A4-B9" smd rect
-		(at -2.400001 -3.4858)
-		(size 0.5842 1.143)
+	(pad "A4-B9" smd roundrect
+		(at -2.400001 -3.5308)
+		(size 0.5842 1.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
 		(uuid "775e5197-99a4-46a5-83bc-9bf4196e6401")
 	)
 	(pad "A5" smd rect
@@ -206,17 +208,19 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "8b3a2b72-0512-4a6c-ab42-7b1205e0fa53")
 	)
-	(pad "B1-A12" smd rect
-		(at 3.2 -3.4858)
-		(size 0.5842 1.143)
+	(pad "B1-A12" smd roundrect
+		(at 3.2 -3.5308)
+		(size 0.5842 1.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.47)
 		(uuid "42cf21bb-b8d8-4668-afe7-a6a0571a7900")
 		(zone_connect 2)
 	)
-	(pad "B4-A9" smd rect
-		(at 2.400001 -3.4858)
-		(size 0.5842 1.143)
+	(pad "B4-A9" smd roundrect
+		(at 2.400001 -3.5308)
+		(size 0.5842 1.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
 		(uuid "0f77accd-4a71-4260-90a7-fd51b21bc4fc")
 	)
 	(pad "B5" smd rect
@@ -340,17 +344,6 @@
 		(fill no)
 		(layer "F.SilkS")
 		(uuid "94a96074-ab5c-4c8a-be5c-f1a2b7e2b66e")
-	)
-	(fp_circle
-		(center -6.6929 -3.4858)
-		(end -6.3119 -3.4858)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(fill no)
-		(layer "B.SilkS")
-		(uuid "c86a3a89-fdda-4f51-a9e5-aca5f6e567d8")
 	)
 	(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 		(offset

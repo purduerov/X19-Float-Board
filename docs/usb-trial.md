@@ -1,6 +1,6 @@
 # USB power on revision E
 
-**For one engineering sample. Hold ordering.** Read `2026-12-30E` on either face. E keeps [trial D’s battery switch](input-switch-trial.md), connectors, radio header and pump pin map. Both Float and Surface use the USB changes below. Use a matched E board, parts list and variant stencil.
+**Start with one engineering sample.** Use the [2026-12-31E artwork and matching stencils](front-artwork.md). The digital revision is on the assembly records. E keeps [trial D’s battery switch](input-switch-trial.md), connectors, radio header and pump pin map. Both Float and Surface use the USB changes below. Use a matched E board, parts list and variant stencil.
 
 ## Two parts to check
 

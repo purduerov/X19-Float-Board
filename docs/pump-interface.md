@@ -1,6 +1,6 @@
 # Float pump interface for revisions B through E
 
-**For design review. Hold fabrication and use the matching parts list.** E uses [the D switch](input-switch-trial.md) and [damped USB input](usb-trial.md). It retains the C connector positions, U12, C40, R45 and the B motor interface. Read the revision on either face. The pin and route comparison below was made on B against `4cc840f` with copper from `d8c1532`.
+**Use the matching Rev E parts list and start with one sample.** E uses [the D switch](input-switch-trial.md) and [damped USB input](usb-trial.md). It retains the C connector positions, U12, C40, R45 and the B motor interface. Check the [front artwork and digital revision](front-artwork.md). The pin and route comparison below was made on B against `4cc840f` with copper from `d8c1532`.
 
 ## Electrical decision
 
