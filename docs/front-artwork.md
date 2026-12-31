@@ -1,6 +1,6 @@
 # Front artwork and assembly identification
 
-Identify this Rev E layout by the two marks on the component side. The Purdue P sits by TP1 and the Purdue ROV crest sits between J2 and R31. The lower edge reads `X19 FLOAT`, `Made by Matthew` and `Lead: Aman Katyal`. The rear has no printed legend. Use the digital release ID **2026-12-31E** on bags, stencils and assembly records. There is no revision or build variant printed on the PCB.
+Identify this Rev E layout by the two marks on the component side. The Purdue P sits by TP1 and the Purdue ROV crest sits between J2 and R31. The lower edge reads `X19 FLOAT`, `Co-made by Matthew Wang and Aman Katyal` and `Lead: Aman Katyal`. The rear has no printed legend. Use the digital release ID **2026-12-31E** on bags, stencils and assembly records. There is no revision or build variant printed on the PCB.
 
 Use a single matching set of the board and both top stencil files. Earlier Rev E stencils have different USB power and ground apertures.
 

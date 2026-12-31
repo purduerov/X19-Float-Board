@@ -30573,8 +30573,8 @@
 			)
 		)
 	)
-	(gr_text "Made by Matthew"
-		(at 126.6 138.66 0)
+	(gr_text "Co-made by Matthew Wang and Aman Katyal"
+		(at 136.25 138.66 0)
 		(layer "F.SilkS")
 		(uuid "21719adb-b4dc-4000-867f-d7539d8e0b50")
 		(effects
@@ -30585,7 +30585,7 @@
 		)
 	)
 	(gr_text "Lead: Aman Katyal"
-		(at 139.6 138.66 0)
+		(at 157.8 138.66 0)
 		(layer "F.SilkS")
 		(uuid "06d77e84-d122-4f48-81ec-9392d43fbb7a")
 		(effects
@@ -30750,7 +30750,7 @@
 		)
 	)
 	(gr_text "X19 FLOAT"
-		(at 133.38 136.55 0)
+		(at 143.2 136.55 0)
 		(layer "F.SilkS")
 		(uuid "168a5ec4-9ebb-42ff-9115-42ab30c5c43d")
 		(effects
